@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-21",
-  "generated_at": "2026-11-21T04:24:10+02:00",
-  "overview": "A heavy AI-model day: Thinking Machines shipped Inkling 2 Mini, a 26B model that runs on a laptop. Google recapped its Gemini 4 lineup, and OpenAI posted robotics and drug-discovery gains. On markets, burrytracker reports Burry trimmed his Nvidia and semiconductor puts, while the All-In crew covered Anthropic going public and the turmoil at Nvidia.",
+  "date": "2026-11-22",
+  "generated_at": "2026-11-22T04:24:11+02:00",
+  "overview": "Two stories dominated AI and tech feeds. The Lean and Mathlib communities certified a Riemann Hypothesis proof released by Levent Alpöge as a 17-million-line Lean library. Separately, Tesla began rolling out FSD v15 with a new real-time 'Reality View'. Also notable: Google's Gemini 4 Neon got strong early praise, OpenAI took the top spots on two leaderboards, and METR said AI R&D capabilities are getting harder to measure.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,54 @@
   },
   "top_items": [
     {
-      "title": "Mira Murati - Thinking Machines' Inkling 2 Mini is a 26B looped transformer that runs on a laptop and scores 20.1 on AA Index",
-      "notes": "https://x.com/miramurati/status/2123872534970208421",
-      "url": "https://x.com/miramurati/status/2123872534970208421",
-      "who": "miramurati",
+      "title": "JTLonsdale - Lean FRO and Mathlib certified Levent Alpöge's Riemann Hypothesis proof, a 17M-line Lean library, after a day of checks",
+      "notes": "https://x.com/JTLonsdale/status/2124208909481042305",
+      "url": "https://x.com/JTLonsdale/status/2124208909481042305",
+      "who": "JTLonsdale",
       "platform": "X"
     },
     {
-      "title": "GoogleAI - Gemini 4 Neon, Hydrogen and Carbon launched alongside Genie 4, Gemini Robotics 2.5 and AlphaGenome 2",
-      "notes": "https://x.com/GoogleAI/status/2123828467124851025",
-      "url": "https://x.com/GoogleAI/status/2123828467124851025",
-      "who": "GoogleAI",
+      "title": "elonmusk - Tesla FSD v15 rollout: new architecture, 25x better critical-intervention rate per release notes, plus 'Reality View'",
+      "notes": "https://x.com/elonmusk/status/2124294755316310346",
+      "url": "https://x.com/elonmusk/status/2124294755316310346",
+      "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Burry reportedly sold 50% of his NVDA and SMH puts, kept Nasdaq 100 April 2027 puts, and added 20% to MELI",
-      "notes": "https://x.com/burrytracker/status/2123841050842186173",
-      "url": "https://x.com/burrytracker/status/2123841050842186173",
-      "who": "burrytracker",
+      "title": "mustafasuleyman - Citing a new METR update, says AI capability is doubling every 3.6 months while getting harder to measure",
+      "notes": "https://x.com/mustafasuleyman/status/2124289221808808335",
+      "url": "https://x.com/mustafasuleyman/status/2124289221808808335",
+      "who": "mustafasuleyman",
       "platform": "X"
     },
     {
-      "title": "Chamath Palihapitiya - New All-In episode covers Anthropic going public, Nvidia's stock slide and talent crisis, and whether the market has bottomed",
-      "notes": "https://x.com/chamath/status/2123910191771177181",
-      "url": "https://x.com/chamath/status/2123910191771177181",
-      "who": "chamath",
-      "platform": "X"
-    },
-    {
-      "title": "Chamath Palihapitiya - Social Capital says ~79% of Anthropic's 2026 revenue is usage-based and new-model discounts cut ~$600M from Q3",
-      "notes": "https://x.com/chamath/status/2123844947967430666",
-      "url": "https://x.com/chamath/status/2123844947967430666",
-      "who": "chamath",
-      "platform": "X"
-    },
-    {
-      "title": "Greg Brockman - Partner xdof says GPT-6.2 Astra scored 41.2% on its Ember-0 robotics benchmark, up from 19.6% for GPT-6 Astra in September",
-      "notes": "https://x.com/gdb/status/2123876651583111322",
-      "url": "https://x.com/gdb/status/2123876651583111322",
+      "title": "gdb - Arena Alignment Index update: OpenAI holds the top 7 spots; Claude Fable 5.2 debuts at #8 and Claude Opus 5.5 falls from #6 to #17",
+      "notes": "https://x.com/gdb/status/2124283509418422305",
+      "url": "https://x.com/gdb/status/2124283509418422305",
       "who": "gdb",
       "platform": "X"
     },
     {
-      "title": "Demis Hassabis - Isomorphic Labs signs a research deal with Merck (MSD) that Hassabis says includes designing a new cancer drug",
-      "notes": "https://x.com/demishassabis/status/2123871861843075099",
-      "url": "https://x.com/demishassabis/status/2123871861843075099",
+      "title": "gdb - GPT-6.2 Astra (high) ranks #1 on DesignArena's Game Dev arena at about $0.98 and 6.8 min per run; Sol (high) is #3 at $0.22",
+      "notes": "https://x.com/gdb/status/2124218429133754499",
+      "url": "https://x.com/gdb/status/2124218429133754499",
+      "who": "gdb",
+      "platform": "X"
+    },
+    {
+      "title": "demishassabis - Reposts early testers who say Gemini 4 Neon beats GPT-6.2 Astra; Google's lineup is Carbon (big), Neon (all-round), Hydrogen (fast)",
+      "notes": "https://x.com/demishassabis/status/2124274930749526225",
+      "url": "https://x.com/demishassabis/status/2124274930749526225",
       "who": "demishassabis",
       "platform": "X"
     },
     {
-      "title": "Greg Brockman - OpenAI launches MedChemBench, a medicinal-chemistry benchmark Brockman says shows very strong model progress",
-      "notes": "https://x.com/gdb/status/2123859658473668694",
-      "url": "https://x.com/gdb/status/2123859658473668694",
-      "who": "gdb",
+      "title": "chamath - Quoting a Cloudflare CEO warning of two years of tech outages from AI-driven cyber threats, argues AI should rewrite company software",
+      "notes": "https://x.com/chamath/status/2124263605046779941",
+      "url": "https://x.com/chamath/status/2124263605046779941",
+      "who": "chamath",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Sat 21 Nov\n• Mira Murati - Thinking Machines' Inkling 2 Mini is a 26B looped transformer that runs on a laptop and scores 20.1 on AA Index\n• GoogleAI - Gemini 4 Neon, Hydrogen and Carbon launched alongside Genie 4, Gemini Robotics 2.5 and AlphaGenome 2\n• burrytracker - Burry reportedly sold 50% of his NVDA and SMH puts, kept Nasdaq 100 April 2027 puts, and added 20% to MELI\n• Chamath Palihapitiya - New All-In episode covers Anthropic going public, Nvidia's stock slide and talent crisis, and whether the market has bottomed\n• Chamath Palihapitiya - Social Capital says ~79% of Anthropic's 2026 revenue is usage-based and new-model discounts cut ~$600M from Q3"
+  "message": "Daily Brief Sun 22 Nov\n• JTLonsdale - Lean FRO and Mathlib certified Levent Alpöge's Riemann Hypothesis proof, a 17M-line Lean library, after a day of checks\n• elonmusk - Tesla FSD v15 rollout: new architecture, 25x better critical-intervention rate per release notes, plus 'Reality View'\n• mustafasuleyman - Citing a new METR update, says AI capability is doubling every 3.6 months while getting harder to measure\n• gdb - Arena Alignment Index update: OpenAI holds the top 7 spots; Claude Fable 5.2 debuts at #8 and Claude Opus 5.5 falls from #6 to #17\n• gdb - GPT-6.2 Astra (high) ranks #1 on DesignArena's Game Dev arena at about $0.98 and 6.8 min per run; Sol (high) is #3 at $0.22"
 }
