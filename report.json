@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-22",
-  "generated_at": "2026-11-22T04:24:11+02:00",
-  "overview": "Two stories dominated AI and tech feeds. The Lean and Mathlib communities certified a Riemann Hypothesis proof released by Levent Alpöge as a 17-million-line Lean library. Separately, Tesla began rolling out FSD v15 with a new real-time 'Reality View'. Also notable: Google's Gemini 4 Neon got strong early praise, OpenAI took the top spots on two leaderboards, and METR said AI R&D capabilities are getting harder to measure.",
+  "date": "2026-11-23",
+  "generated_at": "2026-11-23T04:24:11+02:00",
+  "overview": "The big story: OpenAI published its pretraining progress and proposed industry-wide limits based on perplexity. Sam Altman, Greg Brockman and Mustafa Suleyman all backed it, and Microsoft reported its own comparable score. Markets were the other thread: Bill Ackman warned the Fed risks a recession on Dec 9, and accounts he and burrytracker shared said valuations are the lowest since 2022 and the S&P 500 is more oversold than in 2008. Gemini 4 Neon also topped several AI leaderboards.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,54 +10,61 @@
   },
   "top_items": [
     {
-      "title": "JTLonsdale - Lean FRO and Mathlib certified Levent Alpöge's Riemann Hypothesis proof, a 17M-line Lean library, after a day of checks",
-      "notes": "https://x.com/JTLonsdale/status/2124208909481042305",
-      "url": "https://x.com/JTLonsdale/status/2124208909481042305",
-      "who": "JTLonsdale",
+      "title": "Sam Altman - OpenAI shares pretraining progress and proposes cross-lab limits, measured by perplexity, until AI can be monitored",
+      "notes": "https://x.com/sama/status/2124551594691932405",
+      "url": "https://x.com/sama/status/2124551594691932405",
+      "who": "sama",
       "platform": "X"
     },
     {
-      "title": "elonmusk - Tesla FSD v15 rollout: new architecture, 25x better critical-intervention rate per release notes, plus 'Reality View'",
-      "notes": "https://x.com/elonmusk/status/2124294755316310346",
-      "url": "https://x.com/elonmusk/status/2124294755316310346",
-      "who": "elonmusk",
-      "platform": "X"
-    },
-    {
-      "title": "mustafasuleyman - Citing a new METR update, says AI capability is doubling every 3.6 months while getting harder to measure",
-      "notes": "https://x.com/mustafasuleyman/status/2124289221808808335",
-      "url": "https://x.com/mustafasuleyman/status/2124289221808808335",
+      "title": "Mustafa Suleyman - Microsoft's MAI-2 Base scores 0.819 log-perplexity on OpenAI's eval set, which he puts near GPT-5.6 Sol base",
+      "notes": "https://x.com/mustafasuleyman/status/2124663594449318173",
+      "url": "https://x.com/mustafasuleyman/status/2124663594449318173",
       "who": "mustafasuleyman",
       "platform": "X"
     },
     {
-      "title": "gdb - Arena Alignment Index update: OpenAI holds the top 7 spots; Claude Fable 5.2 debuts at #8 and Claude Opus 5.5 falls from #6 to #17",
-      "notes": "https://x.com/gdb/status/2124283509418422305",
-      "url": "https://x.com/gdb/status/2124283509418422305",
-      "who": "gdb",
+      "title": "Bill Ackman - Warns a Fed hike on Dec 9 could cause a recession; cites SpaceX secured debt at 8.259%, versus under 6% at its IPO",
+      "notes": "https://x.com/BillAckman/status/2124629409105944729",
+      "url": "https://x.com/BillAckman/status/2124629409105944729",
+      "who": "BillAckman",
       "platform": "X"
     },
     {
-      "title": "gdb - GPT-6.2 Astra (high) ranks #1 on DesignArena's Game Dev arena at about $0.98 and 6.8 min per run; Sol (high) is #3 at $0.22",
-      "notes": "https://x.com/gdb/status/2124218429133754499",
-      "url": "https://x.com/gdb/status/2124218429133754499",
-      "who": "gdb",
+      "title": "Bill Ackman - Says stocks are cheap: Yardeni puts S&P 500 forward P/E at 16.4, the lowest since 2022, but technicals rule",
+      "notes": "https://x.com/BillAckman/status/2124531883987833082",
+      "url": "https://x.com/BillAckman/status/2124531883987833082",
+      "who": "BillAckman",
       "platform": "X"
     },
     {
-      "title": "demishassabis - Reposts early testers who say Gemini 4 Neon beats GPT-6.2 Astra; Google's lineup is Carbon (big), Neon (all-round), Hydrogen (fast)",
-      "notes": "https://x.com/demishassabis/status/2124274930749526225",
-      "url": "https://x.com/demishassabis/status/2124274930749526225",
+      "title": "Demis Hassabis - Shared posts saying Gemini 4 Neon took #1 on LiveBench 2.0 at 87.4, ahead of Claude Fable 5.2 and GPT-6.2 Astra",
+      "notes": "https://x.com/demishassabis/status/2124529285449011341",
+      "url": "https://x.com/demishassabis/status/2124529285449011341",
       "who": "demishassabis",
       "platform": "X"
     },
     {
-      "title": "chamath - Quoting a Cloudflare CEO warning of two years of tech outages from AI-driven cyber threats, argues AI should rewrite company software",
-      "notes": "https://x.com/chamath/status/2124263605046779941",
-      "url": "https://x.com/chamath/status/2124263605046779941",
-      "who": "chamath",
+      "title": "Mustafa Suleyman - An AI agent found and exploited a zero-day in a medical-imaging app in about 11 minutes from one command",
+      "notes": "https://x.com/mustafasuleyman/status/2124536771702874472",
+      "url": "https://x.com/mustafasuleyman/status/2124536771702874472",
+      "who": "mustafasuleyman",
+      "platform": "X"
+    },
+    {
+      "title": "Matthew Berman - Ranks models by cost, quality and speed: Opus 5.5, Neon, Fable 5.2, Astra 6.2, Sol 6.2; Sol tops computer control",
+      "notes": "https://x.com/MatthewBerman/status/2124569960282546467",
+      "url": "https://x.com/MatthewBerman/status/2124569960282546467",
+      "who": "MatthewBerman",
+      "platform": "X"
+    },
+    {
+      "title": "Elon Musk - SpaceX relaunched Falcon 9 from the same California pad 32 hours after the previous launch, its fastest turnaround",
+      "notes": "https://x.com/elonmusk/status/2124589255565680900",
+      "url": "https://x.com/elonmusk/status/2124589255565680900",
+      "who": "elonmusk",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Sun 22 Nov\n• JTLonsdale - Lean FRO and Mathlib certified Levent Alpöge's Riemann Hypothesis proof, a 17M-line Lean library, after a day of checks\n• elonmusk - Tesla FSD v15 rollout: new architecture, 25x better critical-intervention rate per release notes, plus 'Reality View'\n• mustafasuleyman - Citing a new METR update, says AI capability is doubling every 3.6 months while getting harder to measure\n• gdb - Arena Alignment Index update: OpenAI holds the top 7 spots; Claude Fable 5.2 debuts at #8 and Claude Opus 5.5 falls from #6 to #17\n• gdb - GPT-6.2 Astra (high) ranks #1 on DesignArena's Game Dev arena at about $0.98 and 6.8 min per run; Sol (high) is #3 at $0.22"
+  "message": "Daily Brief Mon 23 Nov\n• Sam Altman - OpenAI shares pretraining progress and proposes cross-lab limits, measured by perplexity, until AI can be monitored\n• Mustafa Suleyman - Microsoft's MAI-2 Base scores 0.819 log-perplexity on OpenAI's eval set, which he puts near GPT-5.6 Sol base\n• Bill Ackman - Warns a Fed hike on Dec 9 could cause a recession; cites SpaceX secured debt at 8.259%, versus under 6% at its IPO\n• Bill Ackman - Says stocks are cheap: Yardeni puts S&P 500 forward P/E at 16.4, the lowest since 2022, but technicals rule\n• Demis Hassabis - Shared posts saying Gemini 4 Neon took #1 on LiveBench 2.0 at 87.4, ahead of Claude Fable 5.2 and GPT-6.2 Astra"
 }
