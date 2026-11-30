@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-24",
-  "generated_at": "2026-11-24T04:24:13+02:00",
-  "overview": "Nvidia's board reinstated Jensen Huang as CEO, president and director. Posts said the White House intervened, and semiconductor stocks surged, with NVDA cited at +31% to +33%. OpenAI had a busy day: the Shirudo Linux defense runtime, kernel-bug findings from GPT-6 Cyber, the OpenWorks small-business program and GPT-6.2 robotics claims. Google pushed Gemini 4 Neon wider, and accounts relayed claims that Claude produced a VP ≠ VNP proof.",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T14:08:21+02:00",
+  "overview": "A quiet news day dominated by political reposts about USAID. The useful signals are mostly tech and markets. Google says it will expand SMS verification starting today after an account-lockdown scare, and Bill Ackman laid out a bullish year-end call tied to a December 9 Fed hike. Musk added power and Starlink updates: Colossus 2 is now on the TVA grid, and Air New Zealand is adding free Starlink Wi-Fi.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "elonmusk - Reposts Nvidia's release: the board has reinstated Jensen Huang as President, CEO and Board Director, effective immediately",
-      "notes": "https://x.com/elonmusk/status/2124934922884313475",
-      "url": "https://x.com/elonmusk/status/2124934922884313475",
+      "title": "Sundar Pichai - Google lockdown came from automated security signals, not Antigravity use; SMS verification expands starting tomorrow",
+      "notes": "https://x.com/sundarpichai/status/2127253022636130380",
+      "url": "https://x.com/sundarpichai/status/2127253022636130380",
+      "who": "sundarpichai",
+      "platform": "X"
+    },
+    {
+      "title": "BillAckman - Expects a 25bp Fed hike on Dec 9 but a non-hawkish Warsh, and calls a year-end bull run as hedge funds de-lever",
+      "notes": "https://x.com/BillAckman/status/2127218090769563933",
+      "url": "https://x.com/BillAckman/status/2127218090769563933",
+      "who": "BillAckman",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - SpaceX's Colossus 2 connected to the TVA grid at half a megavolt, adding almost a gigawatt of power",
+      "notes": "https://x.com/elonmusk/status/2127108500866126131",
+      "url": "https://x.com/elonmusk/status/2127108500866126131",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Semis ripped on Jensen's return: NVDA +33%, SMCI +19%, MRVL +18%, MU and TSM +16%, ASML +10%",
-      "notes": "https://x.com/burrytracker/status/2124881733891822056",
-      "url": "https://x.com/burrytracker/status/2124881733891822056",
-      "who": "burrytracker",
+      "title": "elonmusk - X is fixing a bug that double-counted iOS video dwell time, which Musk says should cut 'video slop' in feeds",
+      "notes": "https://x.com/elonmusk/status/2127138886363279411",
+      "url": "https://x.com/elonmusk/status/2127138886363279411",
+      "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Michael Burry sold 50% of his NVDA and SMH puts and added 20% to MELI, and now reportedly holds long-dated far-OTM NVDA calls",
-      "notes": "https://x.com/burrytracker/status/2124927201183486104",
-      "url": "https://x.com/burrytracker/status/2124927201183486104",
-      "who": "burrytracker",
+      "title": "elonmusk - Reposts say Air New Zealand will offer free Starlink Wi-Fi across its whole jet fleet; United has it on 735 aircraft",
+      "notes": "https://x.com/elonmusk/status/2127305853518913735",
+      "url": "https://x.com/elonmusk/status/2127305853518913735",
+      "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "chamath - Says the White House confirmed Trump joined Nvidia's board call to argue for Huang's return, calling it a defensible on-record statement",
-      "notes": "https://x.com/chamath/status/2124890007651660011",
-      "url": "https://x.com/chamath/status/2124890007651660011",
-      "who": "chamath",
+      "title": "brian_armstrong - Coinbase CEO says the case for Bitcoin is as strong as ever and sees a good chance the four-year cycle repeats",
+      "notes": "https://x.com/brian_armstrong/status/2127207819581788500",
+      "url": "https://x.com/brian_armstrong/status/2127207819581788500",
+      "who": "brian_armstrong",
       "platform": "X"
     },
     {
-      "title": "gdb - OpenAI and Cisco release Shirudo, an open-source Linux runtime that lets agents write eBPF shields against exploits without downtime",
-      "notes": "https://x.com/gdb/status/2124985602722676794",
-      "url": "https://x.com/gdb/status/2124985602722676794",
-      "who": "gdb",
+      "title": "mustafasuleyman - Reposted Andrew Curran's claim that Anthropic made a major breakthrough in theoretical cryptanalysis",
+      "notes": "https://x.com/mustafasuleyman/status/2127167653005627546",
+      "url": "https://x.com/mustafasuleyman/status/2127167653005627546",
+      "who": "mustafasuleyman",
       "platform": "X"
     },
     {
-      "title": "gdb - OpenAI says one GPT-6 Cyber run validated 948 Linux kernel bugs granting local root and generated patches for review",
-      "notes": "https://x.com/gdb/status/2124015245383180300",
-      "url": "https://x.com/gdb/status/2124015245383180300",
-      "who": "gdb",
-      "platform": "X"
-    },
-    {
-      "title": "MatthewBerman - Relays a claim that Anthropic's Claude found a VP ≠ VNP proof, checked in 73,000 lines of Lean; no human has verified it yet",
-      "notes": "https://x.com/MatthewBerman/status/2125016089277190205",
-      "url": "https://x.com/MatthewBerman/status/2125016089277190205",
-      "who": "MatthewBerman",
-      "platform": "X"
-    },
-    {
-      "title": "gdb - OpenAI launches OpenWorks, paying local AI experts (reportedly up to $8,000/month) to help small businesses adopt AI at no cost to owners",
-      "notes": "https://x.com/gdb/status/2124940416072200521",
-      "url": "https://x.com/gdb/status/2124940416072200521",
-      "who": "gdb",
+      "title": "JTLonsdale - Globes op-ed argues Israel's post-Oct 7 defense startups need scaled home contracts within two years",
+      "notes": "https://x.com/JTLonsdale/status/2127128605306081548",
+      "url": "https://x.com/JTLonsdale/status/2127128605306081548",
+      "who": "JTLonsdale",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Tue 24 Nov\n• elonmusk - Reposts Nvidia's release: the board has reinstated Jensen Huang as President, CEO and Board Director, effective immediately\n• burrytracker - Semis ripped on Jensen's return: NVDA +33%, SMCI +19%, MRVL +18%, MU and TSM +16%, ASML +10%\n• burrytracker - Michael Burry sold 50% of his NVDA and SMH puts and added 20% to MELI, and now reportedly holds long-dated far-OTM NVDA calls\n• chamath - Says the White House confirmed Trump joined Nvidia's board call to argue for Huang's return, calling it a defensible on-record statement\n• gdb - OpenAI and Cisco release Shirudo, an open-source Linux runtime that lets agents write eBPF shields against exploits without downtime"
+  "message": "Daily Brief Mon 30 Nov\n• Sundar Pichai - Google lockdown came from automated security signals, not Antigravity use; SMS verification expands starting tomorrow\n• BillAckman - Expects a 25bp Fed hike on Dec 9 but a non-hawkish Warsh, and calls a year-end bull run as hedge funds de-lever\n• elonmusk - SpaceX's Colossus 2 connected to the TVA grid at half a megavolt, adding almost a gigawatt of power\n• elonmusk - X is fixing a bug that double-counted iOS video dwell time, which Musk says should cut 'video slop' in feeds\n• elonmusk - Reposts say Air New Zealand will offer free Starlink Wi-Fi across its whole jet fleet; United has it on 735 aircraft"
 }
