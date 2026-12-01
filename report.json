@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T14:08:21+02:00",
-  "overview": "A quiet news day dominated by political reposts about USAID. The useful signals are mostly tech and markets. Google says it will expand SMS verification starting today after an account-lockdown scare, and Bill Ackman laid out a bullish year-end call tied to a December 9 Fed hike. Musk added power and Starlink updates: Colossus 2 is now on the TVA grid, and Air New Zealand is adding free Starlink Wi-Fi.",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T04:24:24+02:00",
+  "overview": "The big theme is AI safety policy. Dario Amodei laid out legislative principles and a six-week pretraining delay, OpenAI proposed limits on how smart superintelligence can get, the UK PM warned about self-improving AI, and David Sacks called Anthropic's proposal regulatory capture. On the market side, burrytracker reports Michael Burry is shorting 'safe' blue chips including Apple, and xAI renamed Cursor to Grok Build. Your interests file is still the blank template, so this brief is ranked on general AI, tech and investing relevance, with politics skipped.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "Sundar Pichai - Google lockdown came from automated security signals, not Antigravity use; SMS verification expands starting tomorrow",
-      "notes": "https://x.com/sundarpichai/status/2127253022636130380",
-      "url": "https://x.com/sundarpichai/status/2127253022636130380",
-      "who": "sundarpichai",
+      "title": "Dario Amodei - Anthropic delayed pretraining of its next model by at least six weeks; new essay proposes a speed limit on recursive self-improvement",
+      "notes": "https://x.com/DarioAmodei/status/2127395811915145423",
+      "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+      "who": "DarioAmodei",
       "platform": "X"
     },
     {
-      "title": "BillAckman - Expects a 25bp Fed hike on Dec 9 but a non-hawkish Warsh, and calls a year-end bull run as hedge funds de-lever",
-      "notes": "https://x.com/BillAckman/status/2127218090769563933",
-      "url": "https://x.com/BillAckman/status/2127218090769563933",
-      "who": "BillAckman",
+      "title": "Sam Altman - OpenAI proposes evolving limits on how much smarter superintelligence can get than people, as ChatGPT turns 4",
+      "notes": "https://x.com/sama/status/2127475421830852976",
+      "url": "https://x.com/sama/status/2127475421830852976",
+      "who": "sama",
       "platform": "X"
     },
     {
-      "title": "elonmusk - SpaceX's Colossus 2 connected to the TVA grid at half a megavolt, adding almost a gigawatt of power",
-      "notes": "https://x.com/elonmusk/status/2127108500866126131",
-      "url": "https://x.com/elonmusk/status/2127108500866126131",
+      "title": "David Sacks - says Anthropic's draft bill sets 'frontier' at 10^25 FLOPs, about 100x below today's ~10^27 models, pulling in startups",
+      "notes": "https://x.com/DavidSacks/status/2127475954708557835",
+      "url": "https://x.com/DavidSacks/status/2127475954708557835",
+      "who": "DavidSacks",
+      "platform": "X"
+    },
+    {
+      "title": "burrytracker - reports Michael Burry is shorting 'Generals' like AAPL, COST, JPM and KO, including Apple puts expiring summer 2027",
+      "notes": "https://x.com/burrytracker/status/2127534005994344454",
+      "url": "https://x.com/burrytracker/status/2127534005994344454",
+      "who": "burrytracker",
+      "platform": "X"
+    },
+    {
+      "title": "Grok Build - per a post Elon Musk reshared, Cursor is now Grok Build, rewritten from scratch and claimed to be 3-10x faster",
+      "notes": "https://x.com/elonmusk/status/2127549190494658865",
+      "url": "https://x.com/elonmusk/status/2127549190494658865",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "elonmusk - X is fixing a bug that double-counted iOS video dwell time, which Musk says should cut 'video slop' in feeds",
-      "notes": "https://x.com/elonmusk/status/2127138886363279411",
-      "url": "https://x.com/elonmusk/status/2127138886363279411",
-      "who": "elonmusk",
+      "title": "Matthew Berman - Anthropic's lattice cryptography papers 'don't seem as big a deal'; Anthropic says no practical impact on today's security",
+      "notes": "https://x.com/MatthewBerman/status/2127547593991532884",
+      "url": "https://x.com/MatthewBerman/status/2127547593991532884",
+      "who": "MatthewBerman",
       "platform": "X"
     },
     {
-      "title": "elonmusk - Reposts say Air New Zealand will offer free Starlink Wi-Fi across its whole jet fleet; United has it on 735 aircraft",
-      "notes": "https://x.com/elonmusk/status/2127305853518913735",
-      "url": "https://x.com/elonmusk/status/2127305853518913735",
-      "who": "elonmusk",
+      "title": "Chamath Palihapitiya - says Anthropic was 'essentially profitable' despite a $104B 9-month net loss, $94.3B of it convertible-note accounting",
+      "notes": "https://x.com/chamath/status/2127473264322806256",
+      "url": "https://x.com/chamath/status/2127473264322806256",
+      "who": "chamath",
       "platform": "X"
     },
     {
-      "title": "brian_armstrong - Coinbase CEO says the case for Bitcoin is as strong as ever and sees a good chance the four-year cycle repeats",
-      "notes": "https://x.com/brian_armstrong/status/2127207819581788500",
-      "url": "https://x.com/brian_armstrong/status/2127207819581788500",
-      "who": "brian_armstrong",
-      "platform": "X"
-    },
-    {
-      "title": "mustafasuleyman - Reposted Andrew Curran's claim that Anthropic made a major breakthrough in theoretical cryptanalysis",
-      "notes": "https://x.com/mustafasuleyman/status/2127167653005627546",
-      "url": "https://x.com/mustafasuleyman/status/2127167653005627546",
-      "who": "mustafasuleyman",
-      "platform": "X"
-    },
-    {
-      "title": "JTLonsdale - Globes op-ed argues Israel's post-Oct 7 defense startups need scaled home contracts within two years",
-      "notes": "https://x.com/JTLonsdale/status/2127128605306081548",
-      "url": "https://x.com/JTLonsdale/status/2127128605306081548",
-      "who": "JTLonsdale",
+      "title": "Demis Hassabis - backs UK PM's warning that self-improving AI is a line 'we cannot simply allow technology to cross unchecked'",
+      "notes": "https://x.com/demishassabis/status/2127511081652568507",
+      "url": "https://x.com/demishassabis/status/2127511081652568507",
+      "who": "demishassabis",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Mon 30 Nov\n• Sundar Pichai - Google lockdown came from automated security signals, not Antigravity use; SMS verification expands starting tomorrow\n• BillAckman - Expects a 25bp Fed hike on Dec 9 but a non-hawkish Warsh, and calls a year-end bull run as hedge funds de-lever\n• elonmusk - SpaceX's Colossus 2 connected to the TVA grid at half a megavolt, adding almost a gigawatt of power\n• elonmusk - X is fixing a bug that double-counted iOS video dwell time, which Musk says should cut 'video slop' in feeds\n• elonmusk - Reposts say Air New Zealand will offer free Starlink Wi-Fi across its whole jet fleet; United has it on 735 aircraft"
+  "message": "Daily Brief Tue 01 Dec\n• Dario Amodei - Anthropic delayed pretraining of its next model by at least six weeks; new essay proposes a speed limit on recursive self-improvement\n• Sam Altman - OpenAI proposes evolving limits on how much smarter superintelligence can get than people, as ChatGPT turns 4\n• David Sacks - says Anthropic's draft bill sets 'frontier' at 10^25 FLOPs, about 100x below today's ~10^27 models, pulling in startups\n• burrytracker - reports Michael Burry is shorting 'Generals' like AAPL, COST, JPM and KO, including Apple puts expiring summer 2027\n• Grok Build - per a post Elon Musk reshared, Cursor is now Grok Build, rewritten from scratch and claimed to be 3-10x faster"
 }
