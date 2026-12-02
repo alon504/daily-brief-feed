@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T04:24:22+02:00",
-  "overview": "Warren Buffett died at 96, prompting tributes from Gates, Ackman, Dalio, Pichai and others. The other big thread is open AI models: Amazon released Ergo (1.1T-parameter open MoE), and Google DeepMind released CellGemma for cancer drug screening under Apache 2.0. Also notable: OpenAI's GPT-6.2 Cyber on AWS, Michael Burry's new shorts per burrytracker, and Tobi's $500 AI-written inference server.",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:21:09+02:00",
+  "overview": "Warren Buffett's death at 96 (reported as December 1) dominated the feed, with tributes from Ackman, Chamath and others. On the AI side, Google launched Gemini 4 Live and Live Translate, Jeff Dean's new startup DiscoLoopAI announced a $1.2B seed round, and OpenAI expanded Dots and added on-prem deployment through AWS. Your interests file is still the blank template, so this ranking is based on general relevance to tech, AI and investing; fill it in for sharper picks.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,54 +10,61 @@
   },
   "top_items": [
     {
-      "title": "burrytracker - Warren Buffett has died at age 96; Michael Burry and much of the investing world are posting tributes",
-      "notes": "https://x.com/burrytracker/status/2127902015380664698",
-      "url": "https://x.com/burrytracker/status/2127902015380664698",
+      "title": "burrytracker - Warren Buffett died Dec 1 at 96; Berkshire went from $19 to $854,880 a share and Apple from $6.3B to $75.9B under him",
+      "notes": "https://x.com/burrytracker/status/2128146941997453614",
+      "url": "https://x.com/burrytracker/status/2128146941997453614",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "Jeff Bezos - Amazon releases Ergo, a 1.1T-parameter open mixture-of-experts model with 55B active, runnable locally or on Bedrock",
-      "notes": "https://x.com/JeffBezos/status/2127828099622695164",
-      "url": "https://x.com/JeffBezos/status/2127828099622695164",
-      "who": "JeffBezos",
-      "platform": "X"
-    },
-    {
-      "title": "Sundar Pichai - Google's open CellGemma ran 1M+ simulations to find drugs that let CAR T kill resistant thyroid cancer cells",
-      "notes": "https://x.com/sundarpichai/status/2127810568619012413",
-      "url": "https://x.com/sundarpichai/status/2127810568619012413",
+      "title": "Sundar Pichai - Gemini 4 Live is over 3x faster (0.39s to first audio) and Live Translate covers 70+ languages with roughly half the wait",
+      "notes": "https://x.com/sundarpichai/status/2128176058906399018",
+      "url": "https://x.com/sundarpichai/status/2128176058906399018",
       "who": "sundarpichai",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Burry reportedly shorted AAPL, COST, JPM and KO, added LULU, ADBE and MELI, and cut cash to 10-15% from ~25%",
-      "notes": "https://x.com/burrytracker/status/2127805425072407001",
-      "url": "https://x.com/burrytracker/status/2127805425072407001",
-      "who": "burrytracker",
+      "title": "Jeff Dean - DiscoLoopAI raised a $1.2B seed led by Radical and Khosla, with Hinton, LeCun and Google among the investors",
+      "notes": "https://x.com/JeffDean/status/2128148742809497633",
+      "url": "https://x.com/JeffDean/status/2128148742809497633",
+      "who": "JeffDean",
       "platform": "X"
     },
     {
-      "title": "Greg Brockman - OpenAI launches GPT-6.2 Cyber and funds up to $25M in AWS credits for security teams in essential sectors",
-      "notes": "https://x.com/gdb/status/2127922680372633952",
-      "url": "https://x.com/gdb/status/2127922680372633952",
+      "title": "Sam Altman - ChatGPT Dots now included in Plus, Pro, Business and Enterprise worldwide, including the EU and UK, plus an app redesign",
+      "notes": "https://x.com/sama/status/2128248766792618217",
+      "url": "https://x.com/sama/status/2128248766792618217",
+      "who": "sama",
+      "platform": "X"
+    },
+    {
+      "title": "Greg Brockman - OpenAI models can now run inside customers' own data centers via AWS AI Factories and Amazon Bedrock",
+      "notes": "https://x.com/gdb/status/2128227206942146744",
+      "url": "https://x.com/gdb/status/2128227206942146744",
       "who": "gdb",
       "platform": "X"
     },
     {
-      "title": "Tobi Lütke - About $500 of AI tokens wrote a Rust inference server running DeepSeek 4.1-flash at 425 tok/s, which he says beats tuned vLLM",
-      "notes": "https://x.com/tobi/status/2127894467030253948",
-      "url": "https://x.com/tobi/status/2127894467030253948",
+      "title": "Dwarkesh Patel - Argues Anthropic and OpenAI should publicly deploy any new model before using it for recursive self-improvement",
+      "notes": "https://x.com/dwarkesh_sp/status/2128219050711134683",
+      "url": "https://x.com/dwarkesh_sp/status/2128219050711134683",
+      "who": "dwarkesh_sp",
+      "platform": "X"
+    },
+    {
+      "title": "Tobi Lutke - Shopify passed its second $1 trillion in GMV, 2.5 years after the first trillion, which took 18 years",
+      "notes": "https://x.com/tobi/status/2128205130168418471",
+      "url": "https://x.com/tobi/status/2128205130168418471",
       "who": "tobi",
       "platform": "X"
     },
     {
-      "title": "elonmusk - Reposts NVIDIA's Kyber Galaxy, an NVL72 'space edition' AI supercomputer built with SpaceX, reportedly 3x smaller and lighter",
-      "notes": "https://x.com/elonmusk/status/2127884148371276265",
-      "url": "https://x.com/elonmusk/status/2127884148371276265",
-      "who": "elonmusk",
+      "title": "burrytracker - Reposted a report that Jane Street disclosed a 5.8% stake in Nebius ($NBIS)",
+      "notes": "https://x.com/burrytracker/status/2128237699374997533",
+      "url": "https://x.com/burrytracker/status/2128237699374997533",
+      "who": "burrytracker",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Wed 02 Dec\n• burrytracker - Warren Buffett has died at age 96; Michael Burry and much of the investing world are posting tributes\n• Jeff Bezos - Amazon releases Ergo, a 1.1T-parameter open mixture-of-experts model with 55B active, runnable locally or on Bedrock\n• Sundar Pichai - Google's open CellGemma ran 1M+ simulations to find drugs that let CAR T kill resistant thyroid cancer cells\n• burrytracker - Burry reportedly shorted AAPL, COST, JPM and KO, added LULU, ADBE and MELI, and cut cash to 10-15% from ~25%\n• Greg Brockman - OpenAI launches GPT-6.2 Cyber and funds up to $25M in AWS credits for security teams in essential sectors"
+  "message": "Daily Brief Thu 03 Dec\n• burrytracker - Warren Buffett died Dec 1 at 96; Berkshire went from $19 to $854,880 a share and Apple from $6.3B to $75.9B under him\n• Sundar Pichai - Gemini 4 Live is over 3x faster (0.39s to first audio) and Live Translate covers 70+ languages with roughly half the wait\n• Jeff Dean - DiscoLoopAI raised a $1.2B seed led by Radical and Khosla, with Hinton, LeCun and Google among the investors\n• Sam Altman - ChatGPT Dots now included in Plus, Pro, Business and Enterprise worldwide, including the EU and UK, plus an app redesign\n• Greg Brockman - OpenAI models can now run inside customers' own data centers via AWS AI Factories and Amazon Bedrock"
 }
