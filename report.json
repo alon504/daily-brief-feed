@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T04:24:24+02:00",
-  "overview": "The big theme is AI safety policy. Dario Amodei laid out legislative principles and a six-week pretraining delay, OpenAI proposed limits on how smart superintelligence can get, the UK PM warned about self-improving AI, and David Sacks called Anthropic's proposal regulatory capture. On the market side, burrytracker reports Michael Burry is shorting 'safe' blue chips including Apple, and xAI renamed Cursor to Grok Build. Your interests file is still the blank template, so this brief is ranked on general AI, tech and investing relevance, with politics skipped.",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T04:24:22+02:00",
+  "overview": "Warren Buffett died at 96, prompting tributes from Gates, Ackman, Dalio, Pichai and others. The other big thread is open AI models: Amazon released Ergo (1.1T-parameter open MoE), and Google DeepMind released CellGemma for cancer drug screening under Apache 2.0. Also notable: OpenAI's GPT-6.2 Cyber on AWS, Michael Burry's new shorts per burrytracker, and Tobi's $500 AI-written inference server.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,54 @@
   },
   "top_items": [
     {
-      "title": "Dario Amodei - Anthropic delayed pretraining of its next model by at least six weeks; new essay proposes a speed limit on recursive self-improvement",
-      "notes": "https://x.com/DarioAmodei/status/2127395811915145423",
-      "url": "https://x.com/DarioAmodei/status/2127395811915145423",
-      "who": "DarioAmodei",
-      "platform": "X"
-    },
-    {
-      "title": "Sam Altman - OpenAI proposes evolving limits on how much smarter superintelligence can get than people, as ChatGPT turns 4",
-      "notes": "https://x.com/sama/status/2127475421830852976",
-      "url": "https://x.com/sama/status/2127475421830852976",
-      "who": "sama",
-      "platform": "X"
-    },
-    {
-      "title": "David Sacks - says Anthropic's draft bill sets 'frontier' at 10^25 FLOPs, about 100x below today's ~10^27 models, pulling in startups",
-      "notes": "https://x.com/DavidSacks/status/2127475954708557835",
-      "url": "https://x.com/DavidSacks/status/2127475954708557835",
-      "who": "DavidSacks",
-      "platform": "X"
-    },
-    {
-      "title": "burrytracker - reports Michael Burry is shorting 'Generals' like AAPL, COST, JPM and KO, including Apple puts expiring summer 2027",
-      "notes": "https://x.com/burrytracker/status/2127534005994344454",
-      "url": "https://x.com/burrytracker/status/2127534005994344454",
+      "title": "burrytracker - Warren Buffett has died at age 96; Michael Burry and much of the investing world are posting tributes",
+      "notes": "https://x.com/burrytracker/status/2127902015380664698",
+      "url": "https://x.com/burrytracker/status/2127902015380664698",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "Grok Build - per a post Elon Musk reshared, Cursor is now Grok Build, rewritten from scratch and claimed to be 3-10x faster",
-      "notes": "https://x.com/elonmusk/status/2127549190494658865",
-      "url": "https://x.com/elonmusk/status/2127549190494658865",
+      "title": "Jeff Bezos - Amazon releases Ergo, a 1.1T-parameter open mixture-of-experts model with 55B active, runnable locally or on Bedrock",
+      "notes": "https://x.com/JeffBezos/status/2127828099622695164",
+      "url": "https://x.com/JeffBezos/status/2127828099622695164",
+      "who": "JeffBezos",
+      "platform": "X"
+    },
+    {
+      "title": "Sundar Pichai - Google's open CellGemma ran 1M+ simulations to find drugs that let CAR T kill resistant thyroid cancer cells",
+      "notes": "https://x.com/sundarpichai/status/2127810568619012413",
+      "url": "https://x.com/sundarpichai/status/2127810568619012413",
+      "who": "sundarpichai",
+      "platform": "X"
+    },
+    {
+      "title": "burrytracker - Burry reportedly shorted AAPL, COST, JPM and KO, added LULU, ADBE and MELI, and cut cash to 10-15% from ~25%",
+      "notes": "https://x.com/burrytracker/status/2127805425072407001",
+      "url": "https://x.com/burrytracker/status/2127805425072407001",
+      "who": "burrytracker",
+      "platform": "X"
+    },
+    {
+      "title": "Greg Brockman - OpenAI launches GPT-6.2 Cyber and funds up to $25M in AWS credits for security teams in essential sectors",
+      "notes": "https://x.com/gdb/status/2127922680372633952",
+      "url": "https://x.com/gdb/status/2127922680372633952",
+      "who": "gdb",
+      "platform": "X"
+    },
+    {
+      "title": "Tobi Lütke - About $500 of AI tokens wrote a Rust inference server running DeepSeek 4.1-flash at 425 tok/s, which he says beats tuned vLLM",
+      "notes": "https://x.com/tobi/status/2127894467030253948",
+      "url": "https://x.com/tobi/status/2127894467030253948",
+      "who": "tobi",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Reposts NVIDIA's Kyber Galaxy, an NVL72 'space edition' AI supercomputer built with SpaceX, reportedly 3x smaller and lighter",
+      "notes": "https://x.com/elonmusk/status/2127884148371276265",
+      "url": "https://x.com/elonmusk/status/2127884148371276265",
       "who": "elonmusk",
-      "platform": "X"
-    },
-    {
-      "title": "Matthew Berman - Anthropic's lattice cryptography papers 'don't seem as big a deal'; Anthropic says no practical impact on today's security",
-      "notes": "https://x.com/MatthewBerman/status/2127547593991532884",
-      "url": "https://x.com/MatthewBerman/status/2127547593991532884",
-      "who": "MatthewBerman",
-      "platform": "X"
-    },
-    {
-      "title": "Chamath Palihapitiya - says Anthropic was 'essentially profitable' despite a $104B 9-month net loss, $94.3B of it convertible-note accounting",
-      "notes": "https://x.com/chamath/status/2127473264322806256",
-      "url": "https://x.com/chamath/status/2127473264322806256",
-      "who": "chamath",
-      "platform": "X"
-    },
-    {
-      "title": "Demis Hassabis - backs UK PM's warning that self-improving AI is a line 'we cannot simply allow technology to cross unchecked'",
-      "notes": "https://x.com/demishassabis/status/2127511081652568507",
-      "url": "https://x.com/demishassabis/status/2127511081652568507",
-      "who": "demishassabis",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Tue 01 Dec\n• Dario Amodei - Anthropic delayed pretraining of its next model by at least six weeks; new essay proposes a speed limit on recursive self-improvement\n• Sam Altman - OpenAI proposes evolving limits on how much smarter superintelligence can get than people, as ChatGPT turns 4\n• David Sacks - says Anthropic's draft bill sets 'frontier' at 10^25 FLOPs, about 100x below today's ~10^27 models, pulling in startups\n• burrytracker - reports Michael Burry is shorting 'Generals' like AAPL, COST, JPM and KO, including Apple puts expiring summer 2027\n• Grok Build - per a post Elon Musk reshared, Cursor is now Grok Build, rewritten from scratch and claimed to be 3-10x faster"
+  "message": "Daily Brief Wed 02 Dec\n• burrytracker - Warren Buffett has died at age 96; Michael Burry and much of the investing world are posting tributes\n• Jeff Bezos - Amazon releases Ergo, a 1.1T-parameter open mixture-of-experts model with 55B active, runnable locally or on Bedrock\n• Sundar Pichai - Google's open CellGemma ran 1M+ simulations to find drugs that let CAR T kill resistant thyroid cancer cells\n• burrytracker - Burry reportedly shorted AAPL, COST, JPM and KO, added LULU, ADBE and MELI, and cut cash to 10-15% from ~25%\n• Greg Brockman - OpenAI launches GPT-6.2 Cyber and funds up to $25M in AWS credits for security teams in essential sectors"
 }
