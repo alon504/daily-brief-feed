@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T01:21:09+02:00",
-  "overview": "Warren Buffett's death at 96 (reported as December 1) dominated the feed, with tributes from Ackman, Chamath and others. On the AI side, Google launched Gemini 4 Live and Live Translate, Jeff Dean's new startup DiscoLoopAI announced a $1.2B seed round, and OpenAI expanded Dots and added on-prem deployment through AWS. Your interests file is still the blank template, so this ranking is based on general relevance to tech, AI and investing; fill it in for sharper picks.",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:24:15+02:00",
+  "overview": "Big AI infrastructure money today: Cognition raised over $3B at a $78B valuation, and Baseten raised $3B at $30B. Tesla says it now has 1,000+ Cybercabs in Texas and is launching in Dallas and Miami. A record Treasury buyback offer and an encryption-upgrade scare (AI vs. elliptic-curve crypto) moved bonds, cyber stocks and crypto chatter.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "burrytracker - Warren Buffett died Dec 1 at 96; Berkshire went from $19 to $854,880 a share and Apple from $6.3B to $75.9B under him",
-      "notes": "https://x.com/burrytracker/status/2128146941997453614",
-      "url": "https://x.com/burrytracker/status/2128146941997453614",
-      "who": "burrytracker",
+      "title": "JTLonsdale - Cognition raised $3B+ at a $78B valuation; run-rate grew from $900M to $1.4B+ since September",
+      "notes": "https://x.com/JTLonsdale/status/2128597194362261805",
+      "url": "https://x.com/JTLonsdale/status/2128597194362261805",
+      "who": "JTLonsdale",
       "platform": "X"
     },
     {
-      "title": "Sundar Pichai - Gemini 4 Live is over 3x faster (0.39s to first audio) and Live Translate covers 70+ languages with roughly half the wait",
-      "notes": "https://x.com/sundarpichai/status/2128176058906399018",
-      "url": "https://x.com/sundarpichai/status/2128176058906399018",
+      "title": "saranormous - Baseten raised a $3B Series G at $30B; revenue up 3x since Series F, net dollar retention over 400%",
+      "notes": "https://x.com/saranormous/status/2128530628060787014",
+      "url": "https://x.com/saranormous/status/2128530628060787014",
+      "who": "saranormous",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Tesla says 1,000+ Cybercabs now run in Texas and the fleet has passed 10M autonomous miles",
+      "notes": "https://x.com/elonmusk/status/2128654467323343233",
+      "url": "https://x.com/elonmusk/status/2128654467323343233",
+      "who": "elonmusk",
+      "platform": "X"
+    },
+    {
+      "title": "chamath - Per Kobeissi, dealers offered a record $75.8B of 10Y/20Y bonds in a Treasury buyback; only $6B was accepted",
+      "notes": "https://x.com/chamath/status/2128667853763362982",
+      "url": "https://x.com/chamath/status/2128667853763362982",
+      "who": "chamath",
+      "platform": "X"
+    },
+    {
+      "title": "brian_armstrong - Backs a take that a possible AI break of 256-bit ECC starts a crypto vs. tradfi race to upgrade",
+      "notes": "https://x.com/brian_armstrong/status/2128574222813253905",
+      "url": "https://x.com/brian_armstrong/status/2128574222813253905",
+      "who": "brian_armstrong",
+      "platform": "X"
+    },
+    {
+      "title": "mustafasuleyman - Microsoft's MAI-Transcribe-2.5 claims #1 on FLEURS (64 languages) at $0.10 per audio hour, ~9x faster than GPT-Transcribe",
+      "notes": "https://x.com/mustafasuleyman/status/2128534512808456242",
+      "url": "https://x.com/mustafasuleyman/status/2128534512808456242",
+      "who": "mustafasuleyman",
+      "platform": "X"
+    },
+    {
+      "title": "sundarpichai - Google released MedGemma 2, an open health model on Gemma 4 that can pull from records and score clinical measures",
+      "notes": "https://x.com/sundarpichai/status/2128536733155479702",
+      "url": "https://x.com/sundarpichai/status/2128536733155479702",
       "who": "sundarpichai",
       "platform": "X"
     },
     {
-      "title": "Jeff Dean - DiscoLoopAI raised a $1.2B seed led by Radical and Khosla, with Hinton, LeCun and Google among the investors",
-      "notes": "https://x.com/JeffDean/status/2128148742809497633",
-      "url": "https://x.com/JeffDean/status/2128148742809497633",
-      "who": "JeffDean",
-      "platform": "X"
-    },
-    {
-      "title": "Sam Altman - ChatGPT Dots now included in Plus, Pro, Business and Enterprise worldwide, including the EU and UK, plus an app redesign",
-      "notes": "https://x.com/sama/status/2128248766792618217",
-      "url": "https://x.com/sama/status/2128248766792618217",
-      "who": "sama",
-      "platform": "X"
-    },
-    {
-      "title": "Greg Brockman - OpenAI models can now run inside customers' own data centers via AWS AI Factories and Amazon Bedrock",
-      "notes": "https://x.com/gdb/status/2128227206942146744",
-      "url": "https://x.com/gdb/status/2128227206942146744",
-      "who": "gdb",
-      "platform": "X"
-    },
-    {
-      "title": "Dwarkesh Patel - Argues Anthropic and OpenAI should publicly deploy any new model before using it for recursive self-improvement",
-      "notes": "https://x.com/dwarkesh_sp/status/2128219050711134683",
-      "url": "https://x.com/dwarkesh_sp/status/2128219050711134683",
-      "who": "dwarkesh_sp",
-      "platform": "X"
-    },
-    {
-      "title": "Tobi Lutke - Shopify passed its second $1 trillion in GMV, 2.5 years after the first trillion, which took 18 years",
-      "notes": "https://x.com/tobi/status/2128205130168418471",
-      "url": "https://x.com/tobi/status/2128205130168418471",
-      "who": "tobi",
-      "platform": "X"
-    },
-    {
-      "title": "burrytracker - Reposted a report that Jane Street disclosed a 5.8% stake in Nebius ($NBIS)",
-      "notes": "https://x.com/burrytracker/status/2128237699374997533",
-      "url": "https://x.com/burrytracker/status/2128237699374997533",
+      "title": "burrytracker - Michael Burry ranked 60 companies on price vs. his '15% for 15 years' value, moat, ROIC and AI threat",
+      "notes": "https://x.com/burrytracker/status/2128611952184205413",
+      "url": "https://x.com/burrytracker/status/2128611952184205413",
       "who": "burrytracker",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Thu 03 Dec\n• burrytracker - Warren Buffett died Dec 1 at 96; Berkshire went from $19 to $854,880 a share and Apple from $6.3B to $75.9B under him\n• Sundar Pichai - Gemini 4 Live is over 3x faster (0.39s to first audio) and Live Translate covers 70+ languages with roughly half the wait\n• Jeff Dean - DiscoLoopAI raised a $1.2B seed led by Radical and Khosla, with Hinton, LeCun and Google among the investors\n• Sam Altman - ChatGPT Dots now included in Plus, Pro, Business and Enterprise worldwide, including the EU and UK, plus an app redesign\n• Greg Brockman - OpenAI models can now run inside customers' own data centers via AWS AI Factories and Amazon Bedrock"
+  "message": "Daily Brief Fri 04 Dec\n• JTLonsdale - Cognition raised $3B+ at a $78B valuation; run-rate grew from $900M to $1.4B+ since September\n• saranormous - Baseten raised a $3B Series G at $30B; revenue up 3x since Series F, net dollar retention over 400%\n• elonmusk - Tesla says 1,000+ Cybercabs now run in Texas and the fleet has passed 10M autonomous miles\n• chamath - Per Kobeissi, dealers offered a record $75.8B of 10Y/20Y bonds in a Treasury buyback; only $6B was accepted\n• brian_armstrong - Backs a take that a possible AI break of 256-bit ECC starts a crypto vs. tradfi race to upgrade"
 }
