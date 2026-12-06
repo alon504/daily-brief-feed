@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T04:24:26+02:00",
-  "overview": "The biggest story is a cryptography scare. The NSA told organizations to move to post-quantum cryptography, and a source cited by Schneier calls the P-256 curve 'broken'. Bitcoin developers are racing on post-quantum proposals while bitcoin fell below $50,000. Anthropic disclosed that most Claude models this year used under 1e26 FLOPs of training compute, Google posted strong Gemini 4 Neon numbers, and Bill Gates sent Congress a seven-step AI letter. Market-stress posts flagged a private credit fund limiting withdrawals and a large jobs revision.",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T04:24:12+02:00",
+  "overview": "The biggest story is a joint OpenAI–Anthropic statement on new classical attacks against elliptic-curve cryptography; Matt Huang's summary says there is no immediate risk. Labs are also sharing pretraining loss curves, Musk reports GPU rental prices rising for large clusters, and OpenAI's Dot agents are spreading. Investors are marking Warren Buffett's death, reported as December 1, and Zillow forecasts a weak 2027 housing market.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "elonmusk - Amplifies NSA push to move to post-quantum crypto now; Grok says P-256 may be 'broken', Bitcoin's curve unaffected",
-      "notes": "https://x.com/elonmusk/status/2128798065846817220",
-      "url": "https://x.com/elonmusk/status/2128798065846817220",
+      "title": "sama - OpenAI and Anthropic issue joint statement on new cryptography advances; Huang says ECC attacks are classical and not an immediate risk",
+      "notes": "https://x.com/sama/status/2129287897572430096",
+      "url": "https://x.com/sama/status/2129287897572430096",
+      "who": "sama",
+      "platform": "X"
+    },
+    {
+      "title": "chamath - Shares Matt Huang's read that the new ECC attacks are theoretical, compares crypto's position to AI and the Riemann Hypothesis",
+      "notes": "https://x.com/chamath/status/2129276485504819598",
+      "url": "https://x.com/chamath/status/2129276485504819598",
+      "who": "chamath",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Promotes X Money as post-quantum ready (X25519MLKEM768, TLS 1.3); Grok Build adds a PQ migration tool with $1,000 credits",
+      "notes": "https://x.com/elonmusk/status/2129282899773960357",
+      "url": "https://x.com/elonmusk/status/2129282899773960357",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "brian_armstrong - Bitcoin Core devs incl. Pieter Wuille aim to publish post-quantum BIPs before end of January",
-      "notes": "https://x.com/brian_armstrong/status/2128869234696503354",
-      "url": "https://x.com/brian_armstrong/status/2128869234696503354",
-      "who": "brian_armstrong",
+      "title": "sama - Praises Anthropic for publishing its pretraining loss trend, after OpenAI shared its own curve",
+      "notes": "https://x.com/sama/status/2129286759980941733",
+      "url": "https://x.com/sama/status/2129286759980941733",
+      "who": "sama",
       "platform": "X"
     },
     {
-      "title": "chamath - Says Anthropic's disclosure that most 2026 Claude models used <1e26 FLOPs puts the frontier within reach of 'tens of companies'",
-      "notes": "https://x.com/chamath/status/2128924029470011432",
-      "url": "https://x.com/chamath/status/2128924029470011432",
-      "who": "chamath",
+      "title": "elonmusk - Says GPU rental prices are rising for large, well-networked blocks and falling for blocks under ~5,000 GPUs",
+      "notes": "https://x.com/elonmusk/status/2129238004443009475",
+      "url": "https://x.com/elonmusk/status/2129238004443009475",
+      "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Cliffwater caps withdrawals on its $30B private credit fund for a 4th straight quarter: ~15% requested, 5% allowed",
-      "notes": "https://x.com/burrytracker/status/2128866061458018663",
-      "url": "https://x.com/burrytracker/status/2128866061458018663",
+      "title": "BillAckman - Shares a mentee's story about Warren Buffett, who the post says died December 1 at age 96",
+      "notes": "https://x.com/BillAckman/status/2129195853902422439",
+      "url": "https://x.com/BillAckman/status/2129195853902422439",
+      "who": "BillAckman",
+      "platform": "X"
+    },
+    {
+      "title": "burrytracker - Zillow forecasts 2027 home sales down 5.4%, the worst year since 2011, with 30-year mortgages at 7.21%",
+      "notes": "https://x.com/burrytracker/status/2129339061206983074",
+      "url": "https://x.com/burrytracker/status/2129339061206983074",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "sundarpichai - Gemini 4 Neon hit 100T cumulative API tokens in two weeks; Google AI Ultra paid subs have more than doubled",
-      "notes": "https://x.com/sundarpichai/status/2129009868380279120",
-      "url": "https://x.com/sundarpichai/status/2129009868380279120",
-      "who": "sundarpichai",
-      "platform": "X"
-    },
-    {
-      "title": "BillGates - Sends Congress a seven-step AI letter, calling AI 'an unprecedented opportunity and a serious threat'",
-      "notes": "https://x.com/BillGates/status/2128895396479185391",
-      "url": "https://x.com/BillGates/status/2128895396479185391",
-      "who": "BillGates",
-      "platform": "X"
-    },
-    {
-      "title": "chamath - New All-In episode covers Buffett's legacy, Jensen's contentious hearings, Nvidia market reaction and 'encryption panic'",
-      "notes": "https://x.com/chamath/status/2129013922611261859",
-      "url": "https://x.com/chamath/status/2129013922611261859",
-      "who": "chamath",
-      "platform": "X"
-    },
-    {
-      "title": "saranormous - Highlights Bending Spoons: AI coding spend down 90% while PRs per engineer rose more than 4x across 400+ SWEs",
-      "notes": "https://x.com/saranormous/status/2128861412697186805",
-      "url": "https://x.com/saranormous/status/2128861412697186805",
-      "who": "saranormous",
+      "title": "steipete - Says the newest models read local iMessage and WhatsApp SQLite databases directly, making his own CLI tools unnecessary",
+      "notes": "https://x.com/steipete/status/2129329840520339954",
+      "url": "https://x.com/steipete/status/2129329840520339954",
+      "who": "steipete",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Sat 05 Dec\n• elonmusk - Amplifies NSA push to move to post-quantum crypto now; Grok says P-256 may be 'broken', Bitcoin's curve unaffected\n• brian_armstrong - Bitcoin Core devs incl. Pieter Wuille aim to publish post-quantum BIPs before end of January\n• chamath - Says Anthropic's disclosure that most 2026 Claude models used <1e26 FLOPs puts the frontier within reach of 'tens of companies'\n• burrytracker - Cliffwater caps withdrawals on its $30B private credit fund for a 4th straight quarter: ~15% requested, 5% allowed\n• sundarpichai - Gemini 4 Neon hit 100T cumulative API tokens in two weeks; Google AI Ultra paid subs have more than doubled"
+  "message": "Daily Brief Sun 06 Dec\n• sama - OpenAI and Anthropic issue joint statement on new cryptography advances; Huang says ECC attacks are classical and not an immediate risk\n• chamath - Shares Matt Huang's read that the new ECC attacks are theoretical, compares crypto's position to AI and the Riemann Hypothesis\n• elonmusk - Promotes X Money as post-quantum ready (X25519MLKEM768, TLS 1.3); Grok Build adds a PQ migration tool with $1,000 credits\n• sama - Praises Anthropic for publishing its pretraining loss trend, after OpenAI shared its own curve\n• elonmusk - Says GPU rental prices are rising for large, well-networked blocks and falling for blocks under ~5,000 GPUs"
 }
