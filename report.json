@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T04:24:12+02:00",
-  "overview": "The biggest story is a joint OpenAI–Anthropic statement on new classical attacks against elliptic-curve cryptography; Matt Huang's summary says there is no immediate risk. Labs are also sharing pretraining loss curves, Musk reports GPU rental prices rising for large clusters, and OpenAI's Dot agents are spreading. Investors are marking Warren Buffett's death, reported as December 1, and Zillow forecasts a weak 2027 housing market.",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:24:15+02:00",
+  "overview": "The biggest themes were AI compute costs, a cryptography breakthrough driving a market trade, and practical market news: US stock trading moves to 23 hours a day, 5 days a week, and SpaceX shares are heading to kids' Trump Accounts. Bill Ackman disclosed a $20M bet on legal-AI firm Legora. Much of the feed was the Musk/Ackman/Chamath feud with Bill Gates and NYC crime politics, which is skipped here.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "sama - OpenAI and Anthropic issue joint statement on new cryptography advances; Huang says ECC attacks are classical and not an immediate risk",
-      "notes": "https://x.com/sama/status/2129287897572430096",
-      "url": "https://x.com/sama/status/2129287897572430096",
-      "who": "sama",
-      "platform": "X"
-    },
-    {
-      "title": "chamath - Shares Matt Huang's read that the new ECC attacks are theoretical, compares crypto's position to AI and the Riemann Hypothesis",
-      "notes": "https://x.com/chamath/status/2129276485504819598",
-      "url": "https://x.com/chamath/status/2129276485504819598",
-      "who": "chamath",
-      "platform": "X"
-    },
-    {
-      "title": "elonmusk - Promotes X Money as post-quantum ready (X25519MLKEM768, TLS 1.3); Grok Build adds a PQ migration tool with $1,000 credits",
-      "notes": "https://x.com/elonmusk/status/2129282899773960357",
-      "url": "https://x.com/elonmusk/status/2129282899773960357",
+      "title": "elonmusk - Musk hopes to send the first SpaceX shares to kids' Trump Accounts within about a week; 3M accounts were claimed in 7 days",
+      "notes": "https://x.com/elonmusk/status/2129706654359036267",
+      "url": "https://x.com/elonmusk/status/2129706654359036267",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "sama - Praises Anthropic for publishing its pretraining loss trend, after OpenAI shared its own curve",
-      "notes": "https://x.com/sama/status/2129286759980941733",
-      "url": "https://x.com/sama/status/2129286759980941733",
-      "who": "sama",
-      "platform": "X"
-    },
-    {
-      "title": "elonmusk - Says GPU rental prices are rising for large, well-networked blocks and falling for blocks under ~5,000 GPUs",
-      "notes": "https://x.com/elonmusk/status/2129238004443009475",
-      "url": "https://x.com/elonmusk/status/2129238004443009475",
-      "who": "elonmusk",
-      "platform": "X"
-    },
-    {
-      "title": "BillAckman - Shares a mentee's story about Warren Buffett, who the post says died December 1 at age 96",
-      "notes": "https://x.com/BillAckman/status/2129195853902422439",
-      "url": "https://x.com/BillAckman/status/2129195853902422439",
-      "who": "BillAckman",
-      "platform": "X"
-    },
-    {
-      "title": "burrytracker - Zillow forecasts 2027 home sales down 5.4%, the worst year since 2011, with 30-year mortgages at 7.21%",
-      "notes": "https://x.com/burrytracker/status/2129339061206983074",
-      "url": "https://x.com/burrytracker/status/2129339061206983074",
+      "title": "burrytracker - Nasdaq and NYSE Arca move to 23/5 trading starting tonight at 9 PM ET, with a daily pause from 8 to 9 PM ET",
+      "notes": "https://x.com/burrytracker/status/2129641084590624774",
+      "url": "https://x.com/burrytracker/status/2129641084590624774",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "steipete - Says the newest models read local iMessage and WhatsApp SQLite databases directly, making his own CLI tools unnecessary",
-      "notes": "https://x.com/steipete/status/2129329840520339954",
-      "url": "https://x.com/steipete/status/2129329840520339954",
-      "who": "steipete",
+      "title": "BillAckman - Pershing Square switched its legal team from Harvey to Legora and invested $20M in Legora's October round led by Gavin Baker",
+      "notes": "https://x.com/BillAckman/status/2129622274537869643",
+      "url": "https://x.com/BillAckman/status/2129622274537869643",
+      "who": "BillAckman",
+      "platform": "X"
+    },
+    {
+      "title": "brian_armstrong - Armstrong pushes back on Chamath's 'long AI + long cryptography + short crypto' trade, saying a crypto breakthrough hits all firms",
+      "notes": "https://x.com/brian_armstrong/status/2129670767478735280",
+      "url": "https://x.com/brian_armstrong/status/2129670767478735280",
+      "who": "brian_armstrong",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Musk says rental quotes for large, well-networked GPU clusters are 'eye-wateringly high' as training spend accelerates",
+      "notes": "https://x.com/elonmusk/status/2129718744012218491",
+      "url": "https://x.com/elonmusk/status/2129718744012218491",
+      "who": "elonmusk",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Per a quoted report, AG Todd Blanche said on Meet the Press there's no evidence Nvidia broke US criminal law in the smuggling probe",
+      "notes": "https://x.com/elonmusk/status/2129705065392832542",
+      "url": "https://x.com/elonmusk/status/2129705065392832542",
+      "who": "elonmusk",
+      "platform": "X"
+    },
+    {
+      "title": "sama - Altman says asking your ChatGPT 'dot' to cancel unused subscriptions and negotiate rates may save more than Plus costs",
+      "notes": "https://x.com/sama/status/2129644484980085159",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "who": "sama",
+      "platform": "X"
+    },
+    {
+      "title": "mustafasuleyman - YouTube is excluding fully AI-generated tracks from music subscription payouts and rolling out AI voice-copy detection for artists",
+      "notes": "https://x.com/mustafasuleyman/status/2129628585657094295",
+      "url": "https://x.com/mustafasuleyman/status/2129628585657094295",
+      "who": "mustafasuleyman",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Sun 06 Dec\n• sama - OpenAI and Anthropic issue joint statement on new cryptography advances; Huang says ECC attacks are classical and not an immediate risk\n• chamath - Shares Matt Huang's read that the new ECC attacks are theoretical, compares crypto's position to AI and the Riemann Hypothesis\n• elonmusk - Promotes X Money as post-quantum ready (X25519MLKEM768, TLS 1.3); Grok Build adds a PQ migration tool with $1,000 credits\n• sama - Praises Anthropic for publishing its pretraining loss trend, after OpenAI shared its own curve\n• elonmusk - Says GPU rental prices are rising for large, well-networked blocks and falling for blocks under ~5,000 GPUs"
+  "message": "Daily Brief Mon 07 Dec\n• elonmusk - Musk hopes to send the first SpaceX shares to kids' Trump Accounts within about a week; 3M accounts were claimed in 7 days\n• burrytracker - Nasdaq and NYSE Arca move to 23/5 trading starting tonight at 9 PM ET, with a daily pause from 8 to 9 PM ET\n• BillAckman - Pershing Square switched its legal team from Harvey to Legora and invested $20M in Legora's October round led by Gavin Baker\n• brian_armstrong - Armstrong pushes back on Chamath's 'long AI + long cryptography + short crypto' trade, saying a crypto breakthrough hits all firms\n• elonmusk - Musk says rental quotes for large, well-networked GPU clusters are 'eye-wateringly high' as training spend accelerates"
 }
