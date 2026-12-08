@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T04:24:15+02:00",
-  "overview": "The biggest themes were AI compute costs, a cryptography breakthrough driving a market trade, and practical market news: US stock trading moves to 23 hours a day, 5 days a week, and SpaceX shares are heading to kids' Trump Accounts. Bill Ackman disclosed a $20M bet on legal-AI firm Legora. Much of the feed was the Musk/Ackman/Chamath feud with Bill Gates and NYC crime politics, which is skipped here.",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T04:24:11+02:00",
+  "overview": "The biggest crypto story is post-quantum security. Brian Armstrong says Coinbase is funding and staffing the Bitcoin Security Consortium's push for quantum-safe signatures, while Burry Tracker reports Michael Burry still calls BTC's valuation 'laughable'. SpaceX says Starship will launch from Florida next month, Coinbase shipped a wallet tool for AI agents, and Andrew Ng launched a new agent course. Most of Elon Musk's volume was USAID, DOGE and crime politics, which this brief skips.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "elonmusk - Musk hopes to send the first SpaceX shares to kids' Trump Accounts within about a week; 3M accounts were claimed in 7 days",
-      "notes": "https://x.com/elonmusk/status/2129706654359036267",
-      "url": "https://x.com/elonmusk/status/2129706654359036267",
-      "who": "elonmusk",
-      "platform": "X"
-    },
-    {
-      "title": "burrytracker - Nasdaq and NYSE Arca move to 23/5 trading starting tonight at 9 PM ET, with a daily pause from 8 to 9 PM ET",
-      "notes": "https://x.com/burrytracker/status/2129641084590624774",
-      "url": "https://x.com/burrytracker/status/2129641084590624774",
-      "who": "burrytracker",
-      "platform": "X"
-    },
-    {
-      "title": "BillAckman - Pershing Square switched its legal team from Harvey to Legora and invested $20M in Legora's October round led by Gavin Baker",
-      "notes": "https://x.com/BillAckman/status/2129622274537869643",
-      "url": "https://x.com/BillAckman/status/2129622274537869643",
-      "who": "BillAckman",
-      "platform": "X"
-    },
-    {
-      "title": "brian_armstrong - Armstrong pushes back on Chamath's 'long AI + long cryptography + short crypto' trade, saying a crypto breakthrough hits all firms",
-      "notes": "https://x.com/brian_armstrong/status/2129670767478735280",
-      "url": "https://x.com/brian_armstrong/status/2129670767478735280",
+      "title": "brian_armstrong - Coinbase is funding and staffing the push to add post-quantum signatures to Bitcoin after developers made it a priority on Dec 3",
+      "notes": "https://x.com/brian_armstrong/status/2130059280598626805",
+      "url": "https://x.com/brian_armstrong/status/2130059280598626805",
       "who": "brian_armstrong",
       "platform": "X"
     },
     {
-      "title": "elonmusk - Musk says rental quotes for large, well-networked GPU clusters are 'eye-wateringly high' as training spend accelerates",
-      "notes": "https://x.com/elonmusk/status/2129718744012218491",
-      "url": "https://x.com/elonmusk/status/2129718744012218491",
+      "title": "burrytracker - Oracle (ORCL) is down 32% in the 74 days since Michael Burry questioned its accounting, including $288B in unstarted leases",
+      "notes": "https://x.com/burrytracker/status/2130037562571894973",
+      "url": "https://x.com/burrytracker/status/2130037562571894973",
+      "who": "burrytracker",
+      "platform": "X"
+    },
+    {
+      "title": "burrytracker - Burry is buying more Build-A-Bear (BBW) after a 76% crash, putting its value at $9/share in a wind-down, $15-17 if growth stops",
+      "notes": "https://x.com/burrytracker/status/2129993988987863461",
+      "url": "https://x.com/burrytracker/status/2129993988987863461",
+      "who": "burrytracker",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Musk says Starship will launch from Cape Canaveral for the first time next month; first Super Heavy booster heads to Florida",
+      "notes": "https://x.com/elonmusk/status/2130100684318290370",
+      "url": "https://x.com/elonmusk/status/2130100684318290370",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "elonmusk - Per a quoted report, AG Todd Blanche said on Meet the Press there's no evidence Nvidia broke US criminal law in the smuggling probe",
-      "notes": "https://x.com/elonmusk/status/2129705065392832542",
-      "url": "https://x.com/elonmusk/status/2129705065392832542",
-      "who": "elonmusk",
+      "title": "brian_armstrong - Coinbase for Agents Wallet MCP gives an AI agent its own self-custodial wallet with user-set limits, or trades from your main wallet",
+      "notes": "https://x.com/brian_armstrong/status/2130032922703118726",
+      "url": "https://x.com/brian_armstrong/status/2130032922703118726",
+      "who": "brian_armstrong",
       "platform": "X"
     },
     {
-      "title": "sama - Altman says asking your ChatGPT 'dot' to cancel unused subscriptions and negotiate rates may save more than Plus costs",
-      "notes": "https://x.com/sama/status/2129644484980085159",
-      "url": "https://x.com/sama/status/2129644484980085159",
-      "who": "sama",
+      "title": "AndrewYNg - New short course 'Agent Harness Engineering' has a practice environment where a separate AI guide watches as you build",
+      "notes": "https://x.com/AndrewYNg/status/2130005290460541181",
+      "url": "https://x.com/AndrewYNg/status/2130005290460541181",
+      "who": "AndrewYNg",
       "platform": "X"
     },
     {
-      "title": "mustafasuleyman - YouTube is excluding fully AI-generated tracks from music subscription payouts and rolling out AI voice-copy detection for artists",
-      "notes": "https://x.com/mustafasuleyman/status/2129628585657094295",
-      "url": "https://x.com/mustafasuleyman/status/2129628585657094295",
-      "who": "mustafasuleyman",
+      "title": "brian_armstrong - Armstrong hosts a mid-January San Francisco dinner on safely increasing human intelligence and may back a founding team from it",
+      "notes": "https://x.com/brian_armstrong/status/2130121872734097818",
+      "url": "https://x.com/brian_armstrong/status/2130121872734097818",
+      "who": "brian_armstrong",
+      "platform": "X"
+    },
+    {
+      "title": "dwarkesh_sp - Dwarkesh worries rules requiring AI to be made 'safe' could in practice force labs to pause external AI deployments",
+      "notes": "https://x.com/dwarkesh_sp/status/2130035865468764536",
+      "url": "https://x.com/dwarkesh_sp/status/2130035865468764536",
+      "who": "dwarkesh_sp",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Mon 07 Dec\n• elonmusk - Musk hopes to send the first SpaceX shares to kids' Trump Accounts within about a week; 3M accounts were claimed in 7 days\n• burrytracker - Nasdaq and NYSE Arca move to 23/5 trading starting tonight at 9 PM ET, with a daily pause from 8 to 9 PM ET\n• BillAckman - Pershing Square switched its legal team from Harvey to Legora and invested $20M in Legora's October round led by Gavin Baker\n• brian_armstrong - Armstrong pushes back on Chamath's 'long AI + long cryptography + short crypto' trade, saying a crypto breakthrough hits all firms\n• elonmusk - Musk says rental quotes for large, well-networked GPU clusters are 'eye-wateringly high' as training spend accelerates"
+  "message": "Daily Brief Tue 08 Dec\n• brian_armstrong - Coinbase is funding and staffing the push to add post-quantum signatures to Bitcoin after developers made it a priority on Dec 3\n• burrytracker - Oracle (ORCL) is down 32% in the 74 days since Michael Burry questioned its accounting, including $288B in unstarted leases\n• burrytracker - Burry is buying more Build-A-Bear (BBW) after a 76% crash, putting its value at $9/share in a wind-down, $15-17 if growth stops\n• elonmusk - Musk says Starship will launch from Cape Canaveral for the first time next month; first Super Heavy booster heads to Florida\n• brian_armstrong - Coinbase for Agents Wallet MCP gives an AI agent its own self-custodial wallet with user-set limits, or trades from your main wallet"
 }
