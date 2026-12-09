@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T04:24:11+02:00",
-  "overview": "The biggest crypto story is post-quantum security. Brian Armstrong says Coinbase is funding and staffing the Bitcoin Security Consortium's push for quantum-safe signatures, while Burry Tracker reports Michael Burry still calls BTC's valuation 'laughable'. SpaceX says Starship will launch from Florida next month, Coinbase shipped a wallet tool for AI agents, and Andrew Ng launched a new agent course. Most of Elon Musk's volume was USAID, DOGE and crime politics, which this brief skips.",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T04:24:13+02:00",
+  "overview": "Google's Nano Banana 3 image model dominated the day, with posts from Sundar Pichai, Demis Hassabis, Koray Kavukcuoglu and Google AI. AI safety rules also moved: Dario Amodei responded to new California bills, and Microsoft proposed five safety steps. On markets, Burry Tracker reported Michael Burry shorting CrowdStrike and Palo Alto, Shopify shipped a Rust rewrite at Black Friday scale, and Meta made Muse Ember 1.1 free for a week.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,54 @@
   },
   "top_items": [
     {
-      "title": "brian_armstrong - Coinbase is funding and staffing the push to add post-quantum signatures to Bitcoin after developers made it a priority on Dec 3",
-      "notes": "https://x.com/brian_armstrong/status/2130059280598626805",
-      "url": "https://x.com/brian_armstrong/status/2130059280598626805",
-      "who": "brian_armstrong",
+      "title": "Sundar Pichai - Nano Banana 3 adds object-level edits, transparent backgrounds, hex color control and editable layers",
+      "notes": "https://x.com/sundarpichai/status/2130354457565421885",
+      "url": "https://x.com/sundarpichai/status/2130354457565421885",
+      "who": "sundarpichai",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Oracle (ORCL) is down 32% in the 74 days since Michael Burry questioned its accounting, including $288B in unstarted leases",
-      "notes": "https://x.com/burrytracker/status/2130037562571894973",
-      "url": "https://x.com/burrytracker/status/2130037562571894973",
+      "title": "Dario Amodei - Anthropic welcomes new California AI bills that cut the frontier-model compute threshold from 10^26 to 10^25",
+      "notes": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "who": "DarioAmodei",
+      "platform": "X"
+    },
+    {
+      "title": "burrytracker - Michael Burry shorts CrowdStrike and Palo Alto, citing price-to-sales jumps from 20x to 46x and from 10x to 30x",
+      "notes": "https://x.com/burrytracker/status/2130391971260756082",
+      "url": "https://x.com/burrytracker/status/2130391971260756082",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Burry is buying more Build-A-Bear (BBW) after a 76% crash, putting its value at $9/share in a wind-down, $15-17 if growth stops",
-      "notes": "https://x.com/burrytracker/status/2129993988987863461",
-      "url": "https://x.com/burrytracker/status/2129993988987863461",
-      "who": "burrytracker",
+      "title": "Tobi Lütke - Shopify rebuilt its storefront renderer in Rust in 90 days, and it served 80B Black Friday requests",
+      "notes": "https://x.com/tobi/status/2130385079163838547",
+      "url": "https://x.com/tobi/status/2130385079163838547",
+      "who": "tobi",
       "platform": "X"
     },
     {
-      "title": "elonmusk - Musk says Starship will launch from Cape Canaveral for the first time next month; first Super Heavy booster heads to Florida",
-      "notes": "https://x.com/elonmusk/status/2130100684318290370",
-      "url": "https://x.com/elonmusk/status/2130100684318290370",
-      "who": "elonmusk",
+      "title": "Mark Zuckerberg - Meta's small agent model Muse Ember 1.1 is free for the next week on the Meta Model API",
+      "notes": "https://x.com/finkd/status/2130331586524819547",
+      "url": "https://x.com/finkd/status/2130331586524819547",
+      "who": "finkd",
       "platform": "X"
     },
     {
-      "title": "brian_armstrong - Coinbase for Agents Wallet MCP gives an AI agent its own self-custodial wallet with user-set limits, or trades from your main wallet",
-      "notes": "https://x.com/brian_armstrong/status/2130032922703118726",
-      "url": "https://x.com/brian_armstrong/status/2130032922703118726",
-      "who": "brian_armstrong",
+      "title": "Mustafa Suleyman - Agents now generate 10x more tokens than humans on OpenRouter, and he predicts another 100x in 2027",
+      "notes": "https://x.com/mustafasuleyman/status/2130418019352392024",
+      "url": "https://x.com/mustafasuleyman/status/2130418019352392024",
+      "who": "mustafasuleyman",
       "platform": "X"
     },
     {
-      "title": "AndrewYNg - New short course 'Agent Harness Engineering' has a practice environment where a separate AI guide watches as you build",
-      "notes": "https://x.com/AndrewYNg/status/2130005290460541181",
-      "url": "https://x.com/AndrewYNg/status/2130005290460541181",
-      "who": "AndrewYNg",
-      "platform": "X"
-    },
-    {
-      "title": "brian_armstrong - Armstrong hosts a mid-January San Francisco dinner on safely increasing human intelligence and may back a founding team from it",
-      "notes": "https://x.com/brian_armstrong/status/2130121872734097818",
-      "url": "https://x.com/brian_armstrong/status/2130121872734097818",
-      "who": "brian_armstrong",
-      "platform": "X"
-    },
-    {
-      "title": "dwarkesh_sp - Dwarkesh worries rules requiring AI to be made 'safe' could in practice force labs to pause external AI deployments",
-      "notes": "https://x.com/dwarkesh_sp/status/2130035865468764536",
-      "url": "https://x.com/dwarkesh_sp/status/2130035865468764536",
-      "who": "dwarkesh_sp",
+      "title": "Tarek Mansour - Kalshi and S&P launch basketball indices tracking all 30 pro teams' performance against expectations",
+      "notes": "https://x.com/mansourtarek_/status/2130399286365966407",
+      "url": "https://x.com/mansourtarek_/status/2130399286365966407",
+      "who": "mansourtarek_",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Tue 08 Dec\n• brian_armstrong - Coinbase is funding and staffing the push to add post-quantum signatures to Bitcoin after developers made it a priority on Dec 3\n• burrytracker - Oracle (ORCL) is down 32% in the 74 days since Michael Burry questioned its accounting, including $288B in unstarted leases\n• burrytracker - Burry is buying more Build-A-Bear (BBW) after a 76% crash, putting its value at $9/share in a wind-down, $15-17 if growth stops\n• elonmusk - Musk says Starship will launch from Cape Canaveral for the first time next month; first Super Heavy booster heads to Florida\n• brian_armstrong - Coinbase for Agents Wallet MCP gives an AI agent its own self-custodial wallet with user-set limits, or trades from your main wallet"
+  "message": "Daily Brief Wed 09 Dec\n• Sundar Pichai - Nano Banana 3 adds object-level edits, transparent backgrounds, hex color control and editable layers\n• Dario Amodei - Anthropic welcomes new California AI bills that cut the frontier-model compute threshold from 10^26 to 10^25\n• burrytracker - Michael Burry shorts CrowdStrike and Palo Alto, citing price-to-sales jumps from 20x to 46x and from 10x to 30x\n• Tobi Lütke - Shopify rebuilt its storefront renderer in Rust in 90 days, and it served 80B Black Friday requests\n• Mark Zuckerberg - Meta's small agent model Muse Ember 1.1 is free for the next week on the Meta Model API"
 }
