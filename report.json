@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T04:24:13+02:00",
-  "overview": "Google's Nano Banana 3 image model dominated the day, with posts from Sundar Pichai, Demis Hassabis, Koray Kavukcuoglu and Google AI. AI safety rules also moved: Dario Amodei responded to new California bills, and Microsoft proposed five safety steps. On markets, Burry Tracker reported Michael Burry shorting CrowdStrike and Palo Alto, Shopify shipped a Rust rewrite at Black Friday scale, and Meta made Muse Ember 1.1 free for a week.",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:24:14+02:00",
+  "overview": "The Fed raised rates 25bps to 4%-4.25% and signalled more hikes in 2027. AI agents dominated the rest of the feed: Google rolled out its Gemini business agent globally, OpenAI showed binary-level security scanning, Thinking Machines launched Tinker Serving, and Amazon is reportedly blocking AI shopping agents. Much of the remaining feed was New York and socialism politics, which is skipped here.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,54 +10,61 @@
   },
   "top_items": [
     {
-      "title": "Sundar Pichai - Nano Banana 3 adds object-level edits, transparent backgrounds, hex color control and editable layers",
-      "notes": "https://x.com/sundarpichai/status/2130354457565421885",
-      "url": "https://x.com/sundarpichai/status/2130354457565421885",
-      "who": "sundarpichai",
-      "platform": "X"
-    },
-    {
-      "title": "Dario Amodei - Anthropic welcomes new California AI bills that cut the frontier-model compute threshold from 10^26 to 10^25",
-      "notes": "https://x.com/DarioAmodei/status/2130409054237298715",
-      "url": "https://x.com/DarioAmodei/status/2130409054237298715",
-      "who": "DarioAmodei",
-      "platform": "X"
-    },
-    {
-      "title": "burrytracker - Michael Burry shorts CrowdStrike and Palo Alto, citing price-to-sales jumps from 20x to 46x and from 10x to 30x",
-      "notes": "https://x.com/burrytracker/status/2130391971260756082",
-      "url": "https://x.com/burrytracker/status/2130391971260756082",
+      "title": "burrytracker - Fed hiked 25bps to 4%-4.25%, projects 2-3 more hikes in 2027 and sees unemployment rising to 4.2%",
+      "notes": "https://x.com/burrytracker/status/2130763967085617291",
+      "url": "https://x.com/burrytracker/status/2130763967085617291",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "Tobi Lütke - Shopify rebuilt its storefront renderer in Rust in 90 days, and it served 80B Black Friday requests",
-      "notes": "https://x.com/tobi/status/2130385079163838547",
-      "url": "https://x.com/tobi/status/2130385079163838547",
-      "who": "tobi",
+      "title": "Sundar Pichai - Google's Gemini agent for business starts rolling out globally today, including in Workspace with memory and cloud VMs",
+      "notes": "https://x.com/sundarpichai/status/2130707563381694577",
+      "url": "https://x.com/sundarpichai/status/2130707563381694577",
+      "who": "sundarpichai",
       "platform": "X"
     },
     {
-      "title": "Mark Zuckerberg - Meta's small agent model Muse Ember 1.1 is free for the next week on the Meta Model API",
-      "notes": "https://x.com/finkd/status/2130331586524819547",
-      "url": "https://x.com/finkd/status/2130331586524819547",
-      "who": "finkd",
+      "title": "Greg Brockman - GPT-6.2 Cyber found, patched and verified a flaw in his router's firmware; OpenAI is seeking binary-scanning partners",
+      "notes": "https://x.com/gdb/status/2130834282784636951",
+      "url": "https://x.com/gdb/status/2130834282784636951",
+      "who": "gdb",
       "platform": "X"
     },
     {
-      "title": "Mustafa Suleyman - Agents now generate 10x more tokens than humans on OpenRouter, and he predicts another 100x in 2027",
-      "notes": "https://x.com/mustafasuleyman/status/2130418019352392024",
-      "url": "https://x.com/mustafasuleyman/status/2130418019352392024",
-      "who": "mustafasuleyman",
+      "title": "burrytracker - Michael Burry added to Adobe, now a top-4 position, saying the valuation is attractive despite pressure from AI rivals",
+      "notes": "https://x.com/burrytracker/status/2130692772667777487",
+      "url": "https://x.com/burrytracker/status/2130692772667777487",
+      "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "Tarek Mansour - Kalshi and S&P launch basketball indices tracking all 30 pro teams' performance against expectations",
-      "notes": "https://x.com/mansourtarek_/status/2130399286365966407",
-      "url": "https://x.com/mansourtarek_/status/2130399286365966407",
-      "who": "mansourtarek_",
+      "title": "Sundar Pichai - Google Quantum AI signs its first commercial on-premises quantum computer deal, installing a system at MIT",
+      "notes": "https://x.com/sundarpichai/status/2130676355394322647",
+      "url": "https://x.com/sundarpichai/status/2130676355394322647",
+      "who": "sundarpichai",
+      "platform": "X"
+    },
+    {
+      "title": "Mira Murati - Tinker Serving enters public beta, letting customers run production inference on models they trained in Tinker",
+      "notes": "https://x.com/miramurati/status/2130752483853222338",
+      "url": "https://x.com/miramurati/status/2130752483853222338",
+      "who": "miramurati",
+      "platform": "X"
+    },
+    {
+      "title": "steipete - OpenClaw 12.6+ now officially supports Google AI Ultra subscriptions, backed by Google DeepMind",
+      "notes": "https://x.com/steipete/status/2130803316179484681",
+      "url": "https://x.com/steipete/status/2130803316179484681",
+      "who": "steipete",
+      "platform": "X"
+    },
+    {
+      "title": "Dwarkesh Patel - Magic co-founder Eric Steinberger makes a costly 180 at his AI lab over fears of self-replicating models",
+      "notes": "https://x.com/dwarkesh_sp/status/2130728648546431260",
+      "url": "https://x.com/dwarkesh_sp/status/2130728648546431260",
+      "who": "dwarkesh_sp",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Wed 09 Dec\n• Sundar Pichai - Nano Banana 3 adds object-level edits, transparent backgrounds, hex color control and editable layers\n• Dario Amodei - Anthropic welcomes new California AI bills that cut the frontier-model compute threshold from 10^26 to 10^25\n• burrytracker - Michael Burry shorts CrowdStrike and Palo Alto, citing price-to-sales jumps from 20x to 46x and from 10x to 30x\n• Tobi Lütke - Shopify rebuilt its storefront renderer in Rust in 90 days, and it served 80B Black Friday requests\n• Mark Zuckerberg - Meta's small agent model Muse Ember 1.1 is free for the next week on the Meta Model API"
+  "message": "Daily Brief Thu 10 Dec\n• burrytracker - Fed hiked 25bps to 4%-4.25%, projects 2-3 more hikes in 2027 and sees unemployment rising to 4.2%\n• Sundar Pichai - Google's Gemini agent for business starts rolling out globally today, including in Workspace with memory and cloud VMs\n• Greg Brockman - GPT-6.2 Cyber found, patched and verified a flaw in his router's firmware; OpenAI is seeking binary-scanning partners\n• burrytracker - Michael Burry added to Adobe, now a top-4 position, saying the valuation is attractive despite pressure from AI rivals\n• Sundar Pichai - Google Quantum AI signs its first commercial on-premises quantum computer deal, installing a system at MIT"
 }
