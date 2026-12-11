@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T04:24:14+02:00",
-  "overview": "The Fed raised rates 25bps to 4%-4.25% and signalled more hikes in 2027. AI agents dominated the rest of the feed: Google rolled out its Gemini business agent globally, OpenAI showed binary-level security scanning, Thinking Machines launched Tinker Serving, and Amazon is reportedly blocking AI shopping agents. Much of the remaining feed was New York and socialism politics, which is skipped here.",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:24:26+02:00",
+  "overview": "The biggest story today is a push in the US House to restrict open-weight AI models. Several accounts you follow are lobbying against it, including Sarah Guo, Tobi Lutke and Yann LeCun. Markets look shaky: Bill Ackman says the market believes the Fed's move will cause a recession, and the Fear & Greed Index hit 'Extreme Fear'. On the product side, Google launched new speech-to-text models and Dwarkesh added Gemini 4 Neon to his AI game benchmark.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "burrytracker - Fed hiked 25bps to 4%-4.25%, projects 2-3 more hikes in 2027 and sees unemployment rising to 4.2%",
-      "notes": "https://x.com/burrytracker/status/2130763967085617291",
-      "url": "https://x.com/burrytracker/status/2130763967085617291",
-      "who": "burrytracker",
+      "title": "saranormous - TRACE Act would register anyone up/downloading powerful Chinese AI models on Hugging Face or GitHub; she warns of rent-only AI",
+      "notes": "https://x.com/saranormous/status/2131199364970287523",
+      "url": "https://x.com/saranormous/status/2131199364970287523",
+      "who": "saranormous",
       "platform": "X"
     },
     {
-      "title": "Sundar Pichai - Google's Gemini agent for business starts rolling out globally today, including in Workspace with memory and cloud VMs",
-      "notes": "https://x.com/sundarpichai/status/2130707563381694577",
-      "url": "https://x.com/sundarpichai/status/2130707563381694577",
+      "title": "Bill Ackman - says the market thinks the Fed's move will tip the US into recession; SpaceX secured debt priced at 8.259%",
+      "notes": "https://x.com/BillAckman/status/2131126660481393140",
+      "url": "https://x.com/BillAckman/status/2131126660481393140",
+      "who": "BillAckman",
+      "platform": "X"
+    },
+    {
+      "title": "Sundar Pichai - Google launches Gemini Transcribe 1 (up to 8 hrs of audio) and Transcribe Live 1, which ranks #1 on Voice Arena for streaming",
+      "notes": "https://x.com/sundarpichai/status/2131077945620086944",
+      "url": "https://x.com/sundarpichai/status/2131077945620086944",
       "who": "sundarpichai",
       "platform": "X"
     },
     {
-      "title": "Greg Brockman - GPT-6.2 Cyber found, patched and verified a flaw in his router's firmware; OpenAI is seeking binary-scanning partners",
-      "notes": "https://x.com/gdb/status/2130834282784636951",
-      "url": "https://x.com/gdb/status/2130834282784636951",
-      "who": "gdb",
-      "platform": "X"
-    },
-    {
-      "title": "burrytracker - Michael Burry added to Adobe, now a top-4 position, saying the valuation is attractive despite pressure from AI rivals",
-      "notes": "https://x.com/burrytracker/status/2130692772667777487",
-      "url": "https://x.com/burrytracker/status/2130692772667777487",
+      "title": "burrytracker - Michael Burry says Birkenstock's 22% drop is a temporary US retailer inventory glut; he is still long and added",
+      "notes": "https://x.com/burrytracker/status/2131077629596066300",
+      "url": "https://x.com/burrytracker/status/2131077629596066300",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "Sundar Pichai - Google Quantum AI signs its first commercial on-premises quantum computer deal, installing a system at MIT",
-      "notes": "https://x.com/sundarpichai/status/2130676355394322647",
-      "url": "https://x.com/sundarpichai/status/2130676355394322647",
-      "who": "sundarpichai",
+      "title": "Bill Ackman - Rogo raised a $400M Series E at a $3.75B valuation with $100M ARR, and Pershing Square joined the round",
+      "notes": "https://x.com/BillAckman/status/2131099198317617650",
+      "url": "https://x.com/BillAckman/status/2131099198317617650",
+      "who": "BillAckman",
       "platform": "X"
     },
     {
-      "title": "Mira Murati - Tinker Serving enters public beta, letting customers run production inference on models they trained in Tinker",
-      "notes": "https://x.com/miramurati/status/2130752483853222338",
-      "url": "https://x.com/miramurati/status/2130752483853222338",
-      "who": "miramurati",
-      "platform": "X"
-    },
-    {
-      "title": "steipete - OpenClaw 12.6+ now officially supports Google AI Ultra subscriptions, backed by Google DeepMind",
-      "notes": "https://x.com/steipete/status/2130803316179484681",
-      "url": "https://x.com/steipete/status/2130803316179484681",
-      "who": "steipete",
-      "platform": "X"
-    },
-    {
-      "title": "Dwarkesh Patel - Magic co-founder Eric Steinberger makes a costly 180 at his AI lab over fears of self-replicating models",
-      "notes": "https://x.com/dwarkesh_sp/status/2130728648546431260",
-      "url": "https://x.com/dwarkesh_sp/status/2130728648546431260",
+      "title": "Dwarkesh Patel - Gemini 4 Neon added to his Blood on the Clocktower AI benchmark: on par with GPT 6.1 Sol, behind GPT 6.2 Astra",
+      "notes": "https://x.com/dwarkesh_sp/status/2131130306807935217",
+      "url": "https://x.com/dwarkesh_sp/status/2131130306807935217",
       "who": "dwarkesh_sp",
+      "platform": "X"
+    },
+    {
+      "title": "Mustafa Suleyman - shared Artificial Analysis ranking Microsoft's MAI Code 2.1 at 53 on its Coding Agent Index, level with GPT-6.2 Astra",
+      "notes": "https://x.com/mustafasuleyman/status/2131079822839521685",
+      "url": "https://x.com/mustafasuleyman/status/2131079822839521685",
+      "who": "mustafasuleyman",
+      "platform": "X"
+    },
+    {
+      "title": "Andrew Ng - launches LearnVector, a 'frontier human development lab' to make people smarter with AI",
+      "notes": "https://x.com/AndrewYNg/status/2131164355777700156",
+      "url": "https://x.com/AndrewYNg/status/2131164355777700156",
+      "who": "AndrewYNg",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Thu 10 Dec\n• burrytracker - Fed hiked 25bps to 4%-4.25%, projects 2-3 more hikes in 2027 and sees unemployment rising to 4.2%\n• Sundar Pichai - Google's Gemini agent for business starts rolling out globally today, including in Workspace with memory and cloud VMs\n• Greg Brockman - GPT-6.2 Cyber found, patched and verified a flaw in his router's firmware; OpenAI is seeking binary-scanning partners\n• burrytracker - Michael Burry added to Adobe, now a top-4 position, saying the valuation is attractive despite pressure from AI rivals\n• Sundar Pichai - Google Quantum AI signs its first commercial on-premises quantum computer deal, installing a system at MIT"
+  "message": "Daily Brief Fri 11 Dec\n• saranormous - TRACE Act would register anyone up/downloading powerful Chinese AI models on Hugging Face or GitHub; she warns of rent-only AI\n• Bill Ackman - says the market thinks the Fed's move will tip the US into recession; SpaceX secured debt priced at 8.259%\n• Sundar Pichai - Google launches Gemini Transcribe 1 (up to 8 hrs of audio) and Transcribe Live 1, which ranks #1 on Voice Arena for streaming\n• burrytracker - Michael Burry says Birkenstock's 22% drop is a temporary US retailer inventory glut; he is still long and added\n• Bill Ackman - Rogo raised a $400M Series E at a $3.75B valuation with $100M ARR, and Pershing Square joined the round"
 }
