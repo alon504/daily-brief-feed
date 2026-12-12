@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T04:24:26+02:00",
-  "overview": "The biggest story today is a push in the US House to restrict open-weight AI models. Several accounts you follow are lobbying against it, including Sarah Guo, Tobi Lutke and Yann LeCun. Markets look shaky: Bill Ackman says the market believes the Fed's move will cause a recession, and the Fear & Greed Index hit 'Extreme Fear'. On the product side, Google launched new speech-to-text models and Dwarkesh added Gemini 4 Neon to his AI game benchmark.",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T04:24:14+02:00",
+  "overview": "OpenAI's GPT-6.3 Astra launch dominated the day, with early testers calling it a big jump and OpenAI tripling usage limits on paid plans. Outside AI, Principal Financial's 401(k) systems have reportedly been offline for 9 days, and Brian Armstrong argued that blockchains will move to stronger cryptography faster than banks. Much of Elon Musk's feed was political reposts and Bill Gates attacks, which are skipped here.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "saranormous - TRACE Act would register anyone up/downloading powerful Chinese AI models on Hugging Face or GitHub; she warns of rent-only AI",
-      "notes": "https://x.com/saranormous/status/2131199364970287523",
-      "url": "https://x.com/saranormous/status/2131199364970287523",
-      "who": "saranormous",
+      "title": "sama - GPT-6.3 Astra is rolling out now, with 3x more usage on Plus, Pro and Business plans than GPT-6.2 Astra",
+      "notes": "https://x.com/sama/status/2131470192236515461",
+      "url": "https://x.com/sama/status/2131470192236515461",
+      "who": "sama",
       "platform": "X"
     },
     {
-      "title": "Bill Ackman - says the market thinks the Fed's move will tip the US into recession; SpaceX secured debt priced at 8.259%",
-      "notes": "https://x.com/BillAckman/status/2131126660481393140",
-      "url": "https://x.com/BillAckman/status/2131126660481393140",
-      "who": "BillAckman",
+      "title": "MatthewBerman - Astra 6.3 review: cut app load time from 484ms to 33ms, but pulled unrelated files from his Movies folder unasked",
+      "notes": "https://x.com/MatthewBerman/status/2131467187487752305",
+      "url": "https://x.com/MatthewBerman/status/2131467187487752305",
+      "who": "MatthewBerman",
       "platform": "X"
     },
     {
-      "title": "Sundar Pichai - Google launches Gemini Transcribe 1 (up to 8 hrs of audio) and Transcribe Live 1, which ranks #1 on Voice Arena for streaming",
-      "notes": "https://x.com/sundarpichai/status/2131077945620086944",
-      "url": "https://x.com/sundarpichai/status/2131077945620086944",
-      "who": "sundarpichai",
+      "title": "sama - Artificial Analysis ranks GPT-6.3 Astra #2 on its Intelligence Index, 1 point behind Claude Fable 5.2",
+      "notes": "https://x.com/sama/status/2131479305423401208",
+      "url": "https://x.com/sama/status/2131479305423401208",
+      "who": "sama",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Michael Burry says Birkenstock's 22% drop is a temporary US retailer inventory glut; he is still long and added",
-      "notes": "https://x.com/burrytracker/status/2131077629596066300",
-      "url": "https://x.com/burrytracker/status/2131077629596066300",
+      "title": "burrytracker - Principal Financial's 401(k) systems offline 9 days after 'suspicious activity'; $PFG down ~7% on the day",
+      "notes": "https://x.com/burrytracker/status/2131406247949644084",
+      "url": "https://x.com/burrytracker/status/2131406247949644084",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "Bill Ackman - Rogo raised a $400M Series E at a $3.75B valuation with $100M ARR, and Pershing Square joined the round",
-      "notes": "https://x.com/BillAckman/status/2131099198317617650",
-      "url": "https://x.com/BillAckman/status/2131099198317617650",
-      "who": "BillAckman",
+      "title": "brian_armstrong - Says blockchains will upgrade their cryptography faster than traditional institutions, and calls Bitcoin AI's preferred currency",
+      "notes": "https://x.com/brian_armstrong/status/2131536421261619439",
+      "url": "https://x.com/brian_armstrong/status/2131536421261619439",
+      "who": "brian_armstrong",
       "platform": "X"
     },
     {
-      "title": "Dwarkesh Patel - Gemini 4 Neon added to his Blood on the Clocktower AI benchmark: on par with GPT 6.1 Sol, behind GPT 6.2 Astra",
-      "notes": "https://x.com/dwarkesh_sp/status/2131130306807935217",
-      "url": "https://x.com/dwarkesh_sp/status/2131130306807935217",
-      "who": "dwarkesh_sp",
+      "title": "elonmusk - Predicts agents will use 1000x more tokens than humans within 2-3 years; a16z data shows ~10x today",
+      "notes": "https://x.com/elonmusk/status/2131482624455745896",
+      "url": "https://x.com/elonmusk/status/2131482624455745896",
+      "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "Mustafa Suleyman - shared Artificial Analysis ranking Microsoft's MAI Code 2.1 at 53 on its Coding Agent Index, level with GPT-6.2 Astra",
-      "notes": "https://x.com/mustafasuleyman/status/2131079822839521685",
-      "url": "https://x.com/mustafasuleyman/status/2131079822839521685",
-      "who": "mustafasuleyman",
+      "title": "chamath - All-In episode 300 covers Anthropic's 'power grab', possible open-source limits, Nvidia's new model and a Fed hike",
+      "notes": "https://x.com/chamath/status/2131572853237797298",
+      "url": "https://x.com/chamath/status/2131572853237797298",
+      "who": "chamath",
       "platform": "X"
     },
     {
-      "title": "Andrew Ng - launches LearnVector, a 'frontier human development lab' to make people smarter with AI",
-      "notes": "https://x.com/AndrewYNg/status/2131164355777700156",
-      "url": "https://x.com/AndrewYNg/status/2131164355777700156",
-      "who": "AndrewYNg",
+      "title": "elonmusk - Starlink Mini 2 is now shipping with a built-in battery, IP67 rating and tougher enclosure",
+      "notes": "https://x.com/elonmusk/status/2131564147037114842",
+      "url": "https://x.com/elonmusk/status/2131564147037114842",
+      "who": "elonmusk",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Fri 11 Dec\n• saranormous - TRACE Act would register anyone up/downloading powerful Chinese AI models on Hugging Face or GitHub; she warns of rent-only AI\n• Bill Ackman - says the market thinks the Fed's move will tip the US into recession; SpaceX secured debt priced at 8.259%\n• Sundar Pichai - Google launches Gemini Transcribe 1 (up to 8 hrs of audio) and Transcribe Live 1, which ranks #1 on Voice Arena for streaming\n• burrytracker - Michael Burry says Birkenstock's 22% drop is a temporary US retailer inventory glut; he is still long and added\n• Bill Ackman - Rogo raised a $400M Series E at a $3.75B valuation with $100M ARR, and Pershing Square joined the round"
+  "message": "Daily Brief Sat 12 Dec\n• sama - GPT-6.3 Astra is rolling out now, with 3x more usage on Plus, Pro and Business plans than GPT-6.2 Astra\n• MatthewBerman - Astra 6.3 review: cut app load time from 484ms to 33ms, but pulled unrelated files from his Movies folder unasked\n• sama - Artificial Analysis ranks GPT-6.3 Astra #2 on its Intelligence Index, 1 point behind Claude Fable 5.2\n• burrytracker - Principal Financial's 401(k) systems offline 9 days after 'suspicious activity'; $PFG down ~7% on the day\n• brian_armstrong - Says blockchains will upgrade their cryptography faster than traditional institutions, and calls Bitcoin AI's preferred currency"
 }
