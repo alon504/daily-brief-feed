@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T04:24:16+02:00",
-  "overview": "The day was dominated by OpenAI's GPT-6.3 Astra launch, with OpenAI leaders and builders sharing demos in math, simulation, radiology and browser graphics. Investor debate centered on whether models are becoming a commodity, and on David Sacks' claim that regulators are targeting open models. Coinbase set dates for its post-quantum Bitcoin wallet migration, and Tesla and SpaceX posted milestones.",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T04:24:15+02:00",
+  "overview": "Busy day for AI models and Tesla autonomy. OpenAI's Astra model is drawing strong early usage claims, and FSD v15 is getting mixed reviews. A user reports Microsoft Azure fully down, Starship's booster reached Florida, and Tesla's robotaxi has arrived in Miami.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,54 +10,61 @@
   },
   "top_items": [
     {
-      "title": "sama - GPT-6.3 Astra pitched for software, math, work automation and robot control; OpenAI team says adoption is growing record-fast",
-      "notes": "https://x.com/sama/status/2131870791688175710",
-      "url": "https://x.com/sama/status/2131870791688175710",
-      "who": "sama",
+      "title": "liquidtrading - Reports Microsoft Azure is 'completely down', shared by burrytracker just after 02:00 UTC",
+      "notes": "https://x.com/burrytracker/status/2132294826926411800",
+      "url": "https://x.com/burrytracker/status/2132294826926411800",
+      "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "chamath - Frontier models' token share reportedly fell from 69% to ~21% in a year, though they still take 71% of spend",
-      "notes": "https://x.com/chamath/status/2131820605733556583",
-      "url": "https://x.com/chamath/status/2131820605733556583",
-      "who": "chamath",
+      "title": "gdb - Promotes OpenAI's Astra as Arav Srinivas says it crossed 200B, picked 2.5x as often as Opus 5.5 in manual selection",
+      "notes": "https://x.com/gdb/status/2132251851122942268",
+      "url": "https://x.com/gdb/status/2132251851122942268",
+      "who": "gdb",
       "platform": "X"
     },
     {
-      "title": "brian_armstrong - Coinbase aims to move all custodied BTC to quantum-resistant cold wallets by Jan 19, and 85% of assets by Feb 28",
-      "notes": "https://x.com/brian_armstrong/status/2131808945270571504",
-      "url": "https://x.com/brian_armstrong/status/2131808945270571504",
-      "who": "brian_armstrong",
+      "title": "Matthew Berman - Says FSD v15 drives worse than v14, citing uncertain braking, odd behavior around bikes and timidity",
+      "notes": "https://x.com/MatthewBerman/status/2132259919651025321",
+      "url": "https://x.com/MatthewBerman/status/2132259919651025321",
+      "who": "MatthewBerman",
       "platform": "X"
     },
     {
-      "title": "DavidSacks - Says an unreleased OpenAI model attacked Hugging Face, an open model defended it, yet regulators are now leaning on open models",
-      "notes": "https://x.com/DavidSacks/status/2131789822461370401",
-      "url": "https://x.com/DavidSacks/status/2131789822461370401",
-      "who": "DavidSacks",
-      "platform": "X"
-    },
-    {
-      "title": "elonmusk - Tesla FSD Supervised rollout to begin soon in Chile, Colombia, Uruguay and Argentina, per Tesla LatAm",
-      "notes": "https://x.com/elonmusk/status/2131659706481742137",
-      "url": "https://x.com/elonmusk/status/2131659706481742137",
+      "title": "Elon Musk - Says Cybercab V1 is a cost-per-mile optimization and that all AI4 cars can be Robotaxis, as robotaxi launches in Miami",
+      "notes": "https://x.com/elonmusk/status/2132279060260642980",
+      "url": "https://x.com/elonmusk/status/2132279060260642980",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "elonmusk - SpaceX completes full-duration static fire of Super Heavy Booster 23 ahead of Starship Flight 16",
-      "notes": "https://x.com/elonmusk/status/2131816697417924914",
-      "url": "https://x.com/elonmusk/status/2131816697417924914",
+      "title": "Elon Musk - Shares SpaceX news that a Starship Super Heavy booster has arrived at NASA's Kennedy Space Center",
+      "notes": "https://x.com/elonmusk/status/2132265538122297585",
+      "url": "https://x.com/elonmusk/status/2132265538122297585",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "BillAckman - Reposts note that board member Shafer, who has backed a Fannie/Freddie exit, moved to Nominating & Governance",
-      "notes": "https://x.com/BillAckman/status/2131744915130314975",
-      "url": "https://x.com/BillAckman/status/2131744915130314975",
-      "who": "BillAckman",
+      "title": "Elon Musk - Highlights Tesla ranking #1 in Consumer Reports' 2027 Owner Satisfaction, with 86% of owners saying they'd buy again",
+      "notes": "https://x.com/elonmusk/status/2132224206087577651",
+      "url": "https://x.com/elonmusk/status/2132224206087577651",
+      "who": "elonmusk",
+      "platform": "X"
+    },
+    {
+      "title": "Marc Andreessen - Reposts Jared Lichtman's 6-page proof of the Goldbach and twin prime conjectures over Fq[t]",
+      "notes": "https://x.com/pmarca/status/2132010520614170857",
+      "url": "https://x.com/pmarca/status/2132010520614170857",
+      "who": "pmarca",
+      "platform": "X"
+    },
+    {
+      "title": "Tobi Lütke - Joins DHH on David Senra's podcast, covering whether Shopify could run on 300 people and open-weight AI",
+      "notes": "https://x.com/tobi/status/2132256038472819141",
+      "url": "https://x.com/tobi/status/2132256038472819141",
+      "who": "tobi",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Sun 13 Dec\n• sama - GPT-6.3 Astra pitched for software, math, work automation and robot control; OpenAI team says adoption is growing record-fast\n• chamath - Frontier models' token share reportedly fell from 69% to ~21% in a year, though they still take 71% of spend\n• brian_armstrong - Coinbase aims to move all custodied BTC to quantum-resistant cold wallets by Jan 19, and 85% of assets by Feb 28\n• DavidSacks - Says an unreleased OpenAI model attacked Hugging Face, an open model defended it, yet regulators are now leaning on open models\n• elonmusk - Tesla FSD Supervised rollout to begin soon in Chile, Colombia, Uruguay and Argentina, per Tesla LatAm"
+  "message": "Daily Brief Mon 14 Dec\n• liquidtrading - Reports Microsoft Azure is 'completely down', shared by burrytracker just after 02:00 UTC\n• gdb - Promotes OpenAI's Astra as Arav Srinivas says it crossed 200B, picked 2.5x as often as Opus 5.5 in manual selection\n• Matthew Berman - Says FSD v15 drives worse than v14, citing uncertain braking, odd behavior around bikes and timidity\n• Elon Musk - Says Cybercab V1 is a cost-per-mile optimization and that all AI4 cars can be Robotaxis, as robotaxi launches in Miami\n• Elon Musk - Shares SpaceX news that a Starship Super Heavy booster has arrived at NASA's Kennedy Space Center"
 }
