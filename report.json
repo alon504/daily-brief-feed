@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T04:24:11+02:00",
-  "overview": "Big AI product day: OpenAI launched Skydive, a voice-driven Mac computer-use feature, and merged ChatGPT Chat and Work, while Google rolled out a free, continuous Gemini agent. On markets, Burry's tracked positions lean into cheap Hong Kong tech, Oracle reported earnings and reportedly finished a 1.2GW OpenAI data center early, and Massachusetts moved against prediction markets. SpaceX targets Starship Flight 16 for Dec 20 and will try to catch both the booster and the ship.",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:01:36+02:00",
+  "overview": "A heavy AI and markets day. EU countries approved Tesla's supervised FSD, and Google DeepMind launched Lyria 4. David Sacks warned that a proposed US bill could effectively shut out open-weight AI models. On markets, Goldman reportedly raised its US recession odds to 20%, and burrytracker says the Fear & Greed Index is back at 'Extreme Fear'.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "gdb - OpenAI's Skydive lets you control your Mac by voice or text; rolling out to Pro users outside EEA/UK/Switzerland and Business Premium",
-      "notes": "https://x.com/gdb/status/2132558714838389209",
-      "url": "https://x.com/gdb/status/2132558714838389209",
-      "who": "gdb",
-      "platform": "X"
-    },
-    {
-      "title": "sama - ChatGPT merges Chat and Work into one experience, with a reasoning slider; ChatGPT and Codex now share one usage allowance",
-      "notes": "https://x.com/sama/status/2132547936395403413",
-      "url": "https://x.com/sama/status/2132547936395403413",
-      "who": "sama",
-      "platform": "X"
-    },
-    {
-      "title": "sundarpichai - New Gemini agent runs as one continuous thread for background errands; free, rolling out in US, Canada, Australia, South Korea",
-      "notes": "https://x.com/sundarpichai/status/2132549554658504884",
-      "url": "https://x.com/sundarpichai/status/2132549554658504884",
-      "who": "sundarpichai",
-      "platform": "X"
-    },
-    {
-      "title": "burrytracker - Burry reportedly buys Samsonite and JD Logistics, shorts Corebridge, adds JD and Haidilao, and calls HK tech near its cheapest ever",
-      "notes": "https://x.com/burrytracker/status/2132529300184469720",
-      "url": "https://x.com/burrytracker/status/2132529300184469720",
-      "who": "burrytracker",
-      "platform": "X"
-    },
-    {
-      "title": "gdb - Kalshi reports Oracle finished a 1.2GW data center for OpenAI ahead of schedule, the same day Oracle posted Q2 FY27 results",
-      "notes": "https://x.com/gdb/status/2132627792122741180",
-      "url": "https://x.com/gdb/status/2132627792122741180",
-      "who": "gdb",
-      "platform": "X"
-    },
-    {
-      "title": "elonmusk - Musk says Starship Flight 16, targeting Dec 20 pending approval, will aim to catch both the booster and the ship",
-      "notes": "https://x.com/elonmusk/status/2132602904376680898",
-      "url": "https://x.com/elonmusk/status/2132602904376680898",
+      "title": "elonmusk - EU member states voted to approve Tesla supervised FSD ('Assisted Driving') Europe-wide; reportedly no country present voted against",
+      "notes": "https://x.com/elonmusk/status/2132871227039416589",
+      "url": "https://x.com/elonmusk/status/2132871227039416589",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "DavidSacks - Sacks says Anthropic's S-1 sold recursive self-improvement as a moat while Dario pitches it as a risk needing regulation",
-      "notes": "https://x.com/DavidSacks/status/2132598054641705316",
-      "url": "https://x.com/DavidSacks/status/2132598054641705316",
+      "title": "DavidSacks - Says the US SAFE AI Act would kill open-weight models through permanent, non-waivable developer liability for third-party fine-tunes",
+      "notes": "https://x.com/DavidSacks/status/2132860840206639163",
+      "url": "https://x.com/DavidSacks/status/2132860840206639163",
       "who": "DavidSacks",
       "platform": "X"
     },
     {
-      "title": "mansourtarek_ - Massachusetts high court reasons event contracts must be inherently financial, moving the state toward banning Kalshi sports contracts",
-      "notes": "https://x.com/mansourtarek_/status/2132600576877920673",
-      "url": "https://x.com/mansourtarek_/status/2132600576877920673",
-      "who": "mansourtarek_",
+      "title": "burrytracker - Says Goldman Sachs raised US recession odds to 20% over 12 months, citing disappointing AI spending as a 2027 risk",
+      "notes": "https://x.com/burrytracker/status/2132862332732948740",
+      "url": "https://x.com/burrytracker/status/2132862332732948740",
+      "who": "burrytracker",
+      "platform": "X"
+    },
+    {
+      "title": "burrytracker - 15 days after Michael Burry disclosed shorts on 10 'Generals', 9 are down, led by Apollo -14% and Ares -10%",
+      "notes": "https://x.com/burrytracker/status/2132859451048661332",
+      "url": "https://x.com/burrytracker/status/2132859451048661332",
+      "who": "burrytracker",
+      "platform": "X"
+    },
+    {
+      "title": "demishassabis - Google DeepMind launches Lyria 4: 48kHz tracks up to 5 minutes, stem editing, more expressive vocals and lyric translation",
+      "notes": "https://x.com/demishassabis/status/2132914804335772129",
+      "url": "https://x.com/demishassabis/status/2132914804335772129",
+      "who": "demishassabis",
+      "platform": "X"
+    },
+    {
+      "title": "johnternus - Apple's Mac mini is now being assembled in Houston",
+      "notes": "https://x.com/johnternus/status/2132809326272323693",
+      "url": "https://x.com/johnternus/status/2132809326272323693",
+      "who": "johnternus",
+      "platform": "X"
+    },
+    {
+      "title": "brian_armstrong - Coinbase for Agents now lets AI agents trade crypto calls and puts within user-set limits",
+      "notes": "https://x.com/brian_armstrong/status/2132938176717349122",
+      "url": "https://x.com/brian_armstrong/status/2132938176717349122",
+      "who": "brian_armstrong",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - xAI's Grok Bot can now build and deploy apps with hosting, a database and user sign-in built in",
+      "notes": "https://x.com/elonmusk/status/2132729718835425443",
+      "url": "https://x.com/elonmusk/status/2132729718835425443",
+      "who": "elonmusk",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Tue 15 Dec\n• gdb - OpenAI's Skydive lets you control your Mac by voice or text; rolling out to Pro users outside EEA/UK/Switzerland and Business Premium\n• sama - ChatGPT merges Chat and Work into one experience, with a reasoning slider; ChatGPT and Codex now share one usage allowance\n• sundarpichai - New Gemini agent runs as one continuous thread for background errands; free, rolling out in US, Canada, Australia, South Korea\n• burrytracker - Burry reportedly buys Samsonite and JD Logistics, shorts Corebridge, adds JD and Haidilao, and calls HK tech near its cheapest ever\n• gdb - Kalshi reports Oracle finished a 1.2GW data center for OpenAI ahead of schedule, the same day Oracle posted Q2 FY27 results"
+  "message": "Daily Brief Wed 16 Dec\n• elonmusk - EU member states voted to approve Tesla supervised FSD ('Assisted Driving') Europe-wide; reportedly no country present voted against\n• DavidSacks - Says the US SAFE AI Act would kill open-weight models through permanent, non-waivable developer liability for third-party fine-tunes\n• burrytracker - Says Goldman Sachs raised US recession odds to 20% over 12 months, citing disappointing AI spending as a 2027 risk\n• burrytracker - 15 days after Michael Burry disclosed shorts on 10 'Generals', 9 are down, led by Apollo -14% and Ares -10%\n• demishassabis - Google DeepMind launches Lyria 4: 48kHz tracks up to 5 minutes, stem editing, more expressive vocals and lyric translation"
 }
