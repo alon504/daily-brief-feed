@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:01:36+02:00",
-  "overview": "A heavy AI and markets day. EU countries approved Tesla's supervised FSD, and Google DeepMind launched Lyria 4. David Sacks warned that a proposed US bill could effectively shut out open-weight AI models. On markets, Goldman reportedly raised its US recession odds to 20%, and burrytracker says the Fear & Greed Index is back at 'Extreme Fear'.",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T04:24:10+02:00",
+  "overview": "A heavy AI-launch day. Google shipped Gemini Titanium, a cybersecurity model for vetted partners, plus two new Gemini Live voice models. OpenAI's team promoted GPT-6.3 Astra's record GDPx score, and Databricks announced a $4B raise at a $236B valuation. On the markets side, Burry Tracker reports Michael Burry flipped to bullish Nvidia calls, four US states sued the major AI labs, and Bill Ackman called stocks 'stupid cheap'.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "elonmusk - EU member states voted to approve Tesla supervised FSD ('Assisted Driving') Europe-wide; reportedly no country present voted against",
-      "notes": "https://x.com/elonmusk/status/2132871227039416589",
-      "url": "https://x.com/elonmusk/status/2132871227039416589",
-      "who": "elonmusk",
+      "title": "Sundar Pichai - Gemini Titanium cyber model leads ExploitBench PLUS at 63.5% and CWE-bench v2 at 77.1%; for vetted partners only",
+      "notes": "https://x.com/sundarpichai/status/2133230996388827377",
+      "url": "https://x.com/sundarpichai/status/2133230996388827377",
+      "who": "sundarpichai",
       "platform": "X"
     },
     {
-      "title": "DavidSacks - Says the US SAFE AI Act would kill open-weight models through permanent, non-waivable developer liability for third-party fine-tunes",
-      "notes": "https://x.com/DavidSacks/status/2132860840206639163",
-      "url": "https://x.com/DavidSacks/status/2132860840206639163",
-      "who": "DavidSacks",
+      "title": "Greg Brockman - SemiAnalysis says GPT-6.3 Astra scored 29.3% on GDPx, 10 points above the previous leader GPT-6.2 Astra",
+      "notes": "https://x.com/gdb/status/2133327061813186900",
+      "url": "https://x.com/gdb/status/2133327061813186900",
+      "who": "gdb",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Says Goldman Sachs raised US recession odds to 20% over 12 months, citing disappointing AI spending as a 2027 risk",
-      "notes": "https://x.com/burrytracker/status/2132862332732948740",
-      "url": "https://x.com/burrytracker/status/2132862332732948740",
+      "title": "Ali Ghodsi - Databricks raises $4B at a $236B valuation; revenue run-rate tops $8B, growing over 70% a year",
+      "notes": "https://x.com/alighodsi/status/2133240089346195600",
+      "url": "https://x.com/alighodsi/status/2133240089346195600",
+      "who": "alighodsi",
+      "platform": "X"
+    },
+    {
+      "title": "burrytracker - Says Michael Burry closed Nvidia puts and opened long-dated, far out-of-the-money calls as a hedge on an AI rebound",
+      "notes": "https://x.com/burrytracker/status/2133244535287468073",
+      "url": "https://x.com/burrytracker/status/2133244535287468073",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "burrytracker - 15 days after Michael Burry disclosed shorts on 10 'Generals', 9 are down, led by Apollo -14% and Ares -10%",
-      "notes": "https://x.com/burrytracker/status/2132859451048661332",
-      "url": "https://x.com/burrytracker/status/2132859451048661332",
+      "title": "burrytracker - Says RI, KY, NM and NH sued OpenAI, Anthropic, Google, Meta and SpaceX to require an independent monitor for new models",
+      "notes": "https://x.com/burrytracker/status/2133229405560266841",
+      "url": "https://x.com/burrytracker/status/2133229405560266841",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "demishassabis - Google DeepMind launches Lyria 4: 48kHz tracks up to 5 minutes, stem editing, more expressive vocals and lyric translation",
-      "notes": "https://x.com/demishassabis/status/2132914804335772129",
-      "url": "https://x.com/demishassabis/status/2132914804335772129",
-      "who": "demishassabis",
+      "title": "Sundar Pichai - Gemini Live Duplex 1 can see, listen and talk at once; Gemini Live 1 scores 88% on Tau-Bench 3.0 Voice",
+      "notes": "https://x.com/sundarpichai/status/2133291624889458987",
+      "url": "https://x.com/sundarpichai/status/2133291624889458987",
+      "who": "sundarpichai",
       "platform": "X"
     },
     {
-      "title": "johnternus - Apple's Mac mini is now being assembled in Houston",
-      "notes": "https://x.com/johnternus/status/2132809326272323693",
-      "url": "https://x.com/johnternus/status/2132809326272323693",
-      "who": "johnternus",
-      "platform": "X"
-    },
-    {
-      "title": "brian_armstrong - Coinbase for Agents now lets AI agents trade crypto calls and puts within user-set limits",
-      "notes": "https://x.com/brian_armstrong/status/2132938176717349122",
-      "url": "https://x.com/brian_armstrong/status/2132938176717349122",
-      "who": "brian_armstrong",
-      "platform": "X"
-    },
-    {
-      "title": "elonmusk - xAI's Grok Bot can now build and deploy apps with hosting, a database and user sign-in built in",
-      "notes": "https://x.com/elonmusk/status/2132729718835425443",
-      "url": "https://x.com/elonmusk/status/2132729718835425443",
+      "title": "Elon Musk - Quotes Anthropic report: agent hours up ~500x since late 2025; Musk says this bodes well for Starlink",
+      "notes": "https://x.com/elonmusk/status/2133230161286049800",
+      "url": "https://x.com/elonmusk/status/2133230161286049800",
       "who": "elonmusk",
+      "platform": "X"
+    },
+    {
+      "title": "Mark Zuckerberg - Meta launches Muse Video 2 and Muse Image 2 with longer, multi-turn generation and editing",
+      "notes": "https://x.com/finkd/status/2133321305361613137",
+      "url": "https://x.com/finkd/status/2133321305361613137",
+      "who": "finkd",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Wed 16 Dec\n• elonmusk - EU member states voted to approve Tesla supervised FSD ('Assisted Driving') Europe-wide; reportedly no country present voted against\n• DavidSacks - Says the US SAFE AI Act would kill open-weight models through permanent, non-waivable developer liability for third-party fine-tunes\n• burrytracker - Says Goldman Sachs raised US recession odds to 20% over 12 months, citing disappointing AI spending as a 2027 risk\n• burrytracker - 15 days after Michael Burry disclosed shorts on 10 'Generals', 9 are down, led by Apollo -14% and Ares -10%\n• demishassabis - Google DeepMind launches Lyria 4: 48kHz tracks up to 5 minutes, stem editing, more expressive vocals and lyric translation"
+  "message": "Daily Brief Thu 17 Dec\n• Sundar Pichai - Gemini Titanium cyber model leads ExploitBench PLUS at 63.5% and CWE-bench v2 at 77.1%; for vetted partners only\n• Greg Brockman - SemiAnalysis says GPT-6.3 Astra scored 29.3% on GDPx, 10 points above the previous leader GPT-6.2 Astra\n• Ali Ghodsi - Databricks raises $4B at a $236B valuation; revenue run-rate tops $8B, growing over 70% a year\n• burrytracker - Says Michael Burry closed Nvidia puts and opened long-dated, far out-of-the-money calls as a hedge on an AI rebound\n• burrytracker - Says RI, KY, NM and NH sued OpenAI, Anthropic, Google, Meta and SpaceX to require an independent monitor for new models"
 }
