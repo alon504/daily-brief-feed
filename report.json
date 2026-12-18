@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T04:24:10+02:00",
-  "overview": "A heavy AI-launch day. Google shipped Gemini Titanium, a cybersecurity model for vetted partners, plus two new Gemini Live voice models. OpenAI's team promoted GPT-6.3 Astra's record GDPx score, and Databricks announced a $4B raise at a $236B valuation. On the markets side, Burry Tracker reports Michael Burry flipped to bullish Nvidia calls, four US states sued the major AI labs, and Bill Ackman called stocks 'stupid cheap'.",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T04:24:15+02:00",
+  "overview": "AI launches lead today: Anthropic released Claude Conjectures with up to $100M in grants, Thinking Machines launched Inkling Interaction, and Musk laid out the next Grok releases. On markets, Ackman doubled down on Fannie/Freddie despite a 67% drop this year and called stocks cheap. One practical item: a 9.8/10 remote-code-execution vulnerability is circulating with an 'update now' warning.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "Sundar Pichai - Gemini Titanium cyber model leads ExploitBench PLUS at 63.5% and CWE-bench v2 at 77.1%; for vetted partners only",
-      "notes": "https://x.com/sundarpichai/status/2133230996388827377",
-      "url": "https://x.com/sundarpichai/status/2133230996388827377",
-      "who": "sundarpichai",
+      "title": "DarioAmodei - Anthropic shares Claude Conjectures, AI-found biology ideas, plus up to $100M in grants and Claude credits to test them",
+      "notes": "https://x.com/DarioAmodei/status/2133656852638634030",
+      "url": "https://x.com/DarioAmodei/status/2133656852638634030",
+      "who": "DarioAmodei",
       "platform": "X"
     },
     {
-      "title": "Greg Brockman - SemiAnalysis says GPT-6.3 Astra scored 29.3% on GDPx, 10 points above the previous leader GPT-6.2 Astra",
-      "notes": "https://x.com/gdb/status/2133327061813186900",
-      "url": "https://x.com/gdb/status/2133327061813186900",
-      "who": "gdb",
-      "platform": "X"
-    },
-    {
-      "title": "Ali Ghodsi - Databricks raises $4B at a $236B valuation; revenue run-rate tops $8B, growing over 70% a year",
-      "notes": "https://x.com/alighodsi/status/2133240089346195600",
-      "url": "https://x.com/alighodsi/status/2133240089346195600",
-      "who": "alighodsi",
-      "platform": "X"
-    },
-    {
-      "title": "burrytracker - Says Michael Burry closed Nvidia puts and opened long-dated, far out-of-the-money calls as a hedge on an AI rebound",
-      "notes": "https://x.com/burrytracker/status/2133244535287468073",
-      "url": "https://x.com/burrytracker/status/2133244535287468073",
-      "who": "burrytracker",
-      "platform": "X"
-    },
-    {
-      "title": "burrytracker - Says RI, KY, NM and NH sued OpenAI, Anthropic, Google, Meta and SpaceX to require an independent monitor for new models",
-      "notes": "https://x.com/burrytracker/status/2133229405560266841",
-      "url": "https://x.com/burrytracker/status/2133229405560266841",
-      "who": "burrytracker",
-      "platform": "X"
-    },
-    {
-      "title": "Sundar Pichai - Gemini Live Duplex 1 can see, listen and talk at once; Gemini Live 1 scores 88% on Tau-Bench 3.0 Voice",
-      "notes": "https://x.com/sundarpichai/status/2133291624889458987",
-      "url": "https://x.com/sundarpichai/status/2133291624889458987",
-      "who": "sundarpichai",
-      "platform": "X"
-    },
-    {
-      "title": "Elon Musk - Quotes Anthropic report: agent hours up ~500x since late 2025; Musk says this bodes well for Starlink",
-      "notes": "https://x.com/elonmusk/status/2133230161286049800",
-      "url": "https://x.com/elonmusk/status/2133230161286049800",
+      "title": "elonmusk - Grok 4.8 due next week and Grok 4.9 in 3-4 weeks; Musk says 4.8 is 'not yet a leading model'",
+      "notes": "https://x.com/elonmusk/status/2133743338071212488",
+      "url": "https://x.com/elonmusk/status/2133743338071212488",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "Mark Zuckerberg - Meta launches Muse Video 2 and Muse Image 2 with longer, multi-turn generation and editing",
-      "notes": "https://x.com/finkd/status/2133321305361613137",
-      "url": "https://x.com/finkd/status/2133321305361613137",
-      "who": "finkd",
+      "title": "BillAckman - Fannie/Freddie shares down 67% this year, but Pershing added 18M shares and holds 200M+",
+      "notes": "https://x.com/BillAckman/status/2133711280804389188",
+      "url": "https://x.com/BillAckman/status/2133711280804389188",
+      "who": "BillAckman",
+      "platform": "X"
+    },
+    {
+      "title": "burrytracker - Ackman calls stocks 'stupid cheap' at ~17x forward S&P earnings and likes MSFT, NFLX and UBER",
+      "notes": "https://x.com/burrytracker/status/2133694754290319426",
+      "url": "https://x.com/burrytracker/status/2133694754290319426",
+      "who": "burrytracker",
+      "platform": "X"
+    },
+    {
+      "title": "miramurati - Thinking Machines launches Inkling Interaction, an AI that perceives continuously and acts when needed; live in the US",
+      "notes": "https://x.com/miramurati/status/2133650714086056393",
+      "url": "https://x.com/miramurati/status/2133650714086056393",
+      "who": "miramurati",
+      "platform": "X"
+    },
+    {
+      "title": "steipete - Reposted warning of a 9.8/10 remote-code-execution vulnerability with the advice to update now",
+      "notes": "https://x.com/steipete/status/2133693063499530651",
+      "url": "https://x.com/steipete/status/2133693063499530651",
+      "who": "steipete",
+      "platform": "X"
+    },
+    {
+      "title": "sundarpichai - Google releases open EmbeddingGemma for Biomedicine; beats MedSigLIP on 26 of 27 benchmarks at about half the size",
+      "notes": "https://x.com/sundarpichai/status/2133608343839400353",
+      "url": "https://x.com/sundarpichai/status/2133608343839400353",
+      "who": "sundarpichai",
+      "platform": "X"
+    },
+    {
+      "title": "PalmerLuckey - Anduril's autonomous Fury jets flew 1,700 nautical miles nonstop and unrefueled from Nevada to Florida",
+      "notes": "https://x.com/PalmerLuckey/status/2133635926836617285",
+      "url": "https://x.com/PalmerLuckey/status/2133635926836617285",
+      "who": "PalmerLuckey",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Thu 17 Dec\n• Sundar Pichai - Gemini Titanium cyber model leads ExploitBench PLUS at 63.5% and CWE-bench v2 at 77.1%; for vetted partners only\n• Greg Brockman - SemiAnalysis says GPT-6.3 Astra scored 29.3% on GDPx, 10 points above the previous leader GPT-6.2 Astra\n• Ali Ghodsi - Databricks raises $4B at a $236B valuation; revenue run-rate tops $8B, growing over 70% a year\n• burrytracker - Says Michael Burry closed Nvidia puts and opened long-dated, far out-of-the-money calls as a hedge on an AI rebound\n• burrytracker - Says RI, KY, NM and NH sued OpenAI, Anthropic, Google, Meta and SpaceX to require an independent monitor for new models"
+  "message": "Daily Brief Fri 18 Dec\n• DarioAmodei - Anthropic shares Claude Conjectures, AI-found biology ideas, plus up to $100M in grants and Claude credits to test them\n• elonmusk - Grok 4.8 due next week and Grok 4.9 in 3-4 weeks; Musk says 4.8 is 'not yet a leading model'\n• BillAckman - Fannie/Freddie shares down 67% this year, but Pershing added 18M shares and holds 200M+\n• burrytracker - Ackman calls stocks 'stupid cheap' at ~17x forward S&P earnings and likes MSFT, NFLX and UBER\n• miramurati - Thinking Machines launches Inkling Interaction, an AI that perceives continuously and acts when needed; live in the US"
 }
