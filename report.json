@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T04:24:15+02:00",
-  "overview": "AI launches lead today: Anthropic released Claude Conjectures with up to $100M in grants, Thinking Machines launched Inkling Interaction, and Musk laid out the next Grok releases. On markets, Ackman doubled down on Fannie/Freddie despite a 67% drop this year and called stocks cheap. One practical item: a 9.8/10 remote-code-execution vulnerability is circulating with an 'update now' warning.",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T04:24:17+02:00",
+  "overview": "Google's Gemini Helium launch led the day. Artificial Analysis says it ties Claude Opus 5.5 on its index at about a third of the cost per task. Elsewhere in AI, Google's interpretability lead Neel Nanda resigned over safety, OpenAI shipped GPT-Live-1.2, and Thinking Machines released an agent fine-tuning benchmark. On the business side, Musk's feed centred on SpaceX's refusal of BEAD broadband subsidies, Starlink hardware and used Tesla prices.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,54 @@
   },
   "top_items": [
     {
-      "title": "DarioAmodei - Anthropic shares Claude Conjectures, AI-found biology ideas, plus up to $100M in grants and Claude credits to test them",
-      "notes": "https://x.com/DarioAmodei/status/2133656852638634030",
-      "url": "https://x.com/DarioAmodei/status/2133656852638634030",
-      "who": "DarioAmodei",
+      "title": "Demis Hassabis - Artificial Analysis says Gemini Helium ties Claude Opus 5.5 at 55 points for ~32% of its cost per task ($3.80 vs $11.99)",
+      "notes": "https://x.com/demishassabis/status/2133998167653818577",
+      "url": "https://x.com/demishassabis/status/2133998167653818577",
+      "who": "demishassabis",
       "platform": "X"
     },
     {
-      "title": "elonmusk - Grok 4.8 due next week and Grok 4.9 in 3-4 weeks; Musk says 4.8 is 'not yet a leading model'",
-      "notes": "https://x.com/elonmusk/status/2133743338071212488",
-      "url": "https://x.com/elonmusk/status/2133743338071212488",
-      "who": "elonmusk",
-      "platform": "X"
-    },
-    {
-      "title": "BillAckman - Fannie/Freddie shares down 67% this year, but Pershing added 18M shares and holds 200M+",
-      "notes": "https://x.com/BillAckman/status/2133711280804389188",
-      "url": "https://x.com/BillAckman/status/2133711280804389188",
+      "title": "Bill Ackman - Shares Neel Nanda's resignation as head of Google's interpretability team, saying AI safety isn't on track",
+      "notes": "https://x.com/BillAckman/status/2134100024854282680",
+      "url": "https://x.com/BillAckman/status/2134100024854282680",
       "who": "BillAckman",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Ackman calls stocks 'stupid cheap' at ~17x forward S&P earnings and likes MSFT, NFLX and UBER",
-      "notes": "https://x.com/burrytracker/status/2133694754290319426",
-      "url": "https://x.com/burrytracker/status/2133694754290319426",
-      "who": "burrytracker",
+      "title": "Greg Brockman - OpenAI's GPT-Live-1.2 adds live video, phone screen sharing and 15 new voices to ChatGPT",
+      "notes": "https://x.com/gdb/status/2133993424911282209",
+      "url": "https://x.com/gdb/status/2133993424911282209",
+      "who": "gdb",
       "platform": "X"
     },
     {
-      "title": "miramurati - Thinking Machines launches Inkling Interaction, an AI that perceives continuously and acts when needed; live in the US",
-      "notes": "https://x.com/miramurati/status/2133650714086056393",
-      "url": "https://x.com/miramurati/status/2133650714086056393",
+      "title": "Mira Murati - Thinking Machines' TinkerBench finds top agents improve a fine-tuned model 28%, running at ~1% of frontier cost",
+      "notes": "https://x.com/miramurati/status/2134056624490938423",
+      "url": "https://x.com/miramurati/status/2134056624490938423",
       "who": "miramurati",
       "platform": "X"
     },
     {
-      "title": "steipete - Reposted warning of a 9.8/10 remote-code-execution vulnerability with the advice to update now",
-      "notes": "https://x.com/steipete/status/2133693063499530651",
-      "url": "https://x.com/steipete/status/2133693063499530651",
-      "who": "steipete",
+      "title": "Elon Musk - SpaceX will connect BEAD-eligible households without subsidies and is turning down $600M+, Musk says",
+      "notes": "https://x.com/elonmusk/status/2134101691779686578",
+      "url": "https://x.com/elonmusk/status/2134101691779686578",
+      "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "sundarpichai - Google releases open EmbeddingGemma for Biomedicine; beats MedSigLIP on 26 of 27 benchmarks at about half the size",
-      "notes": "https://x.com/sundarpichai/status/2133608343839400353",
-      "url": "https://x.com/sundarpichai/status/2133608343839400353",
-      "who": "sundarpichai",
+      "title": "burrytracker - Steve Eisman says on CNBC that AI labs are manufacturing a crisis to win moat-building regulation",
+      "notes": "https://x.com/burrytracker/status/2134023993430880705",
+      "url": "https://x.com/burrytracker/status/2134023993430880705",
+      "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "PalmerLuckey - Anduril's autonomous Fury jets flew 1,700 nautical miles nonstop and unrefueled from Nevada to Florida",
-      "notes": "https://x.com/PalmerLuckey/status/2133635926836617285",
-      "url": "https://x.com/PalmerLuckey/status/2133635926836617285",
-      "who": "PalmerLuckey",
+      "title": "Chamath Palihapitiya - 8090 is hiring sellers at $750k-$2M+ cash and got 300+ applications in 30 minutes",
+      "notes": "https://x.com/chamath/status/2134065083412324639",
+      "url": "https://x.com/chamath/status/2134065083412324639",
+      "who": "chamath",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Fri 18 Dec\n• DarioAmodei - Anthropic shares Claude Conjectures, AI-found biology ideas, plus up to $100M in grants and Claude credits to test them\n• elonmusk - Grok 4.8 due next week and Grok 4.9 in 3-4 weeks; Musk says 4.8 is 'not yet a leading model'\n• BillAckman - Fannie/Freddie shares down 67% this year, but Pershing added 18M shares and holds 200M+\n• burrytracker - Ackman calls stocks 'stupid cheap' at ~17x forward S&P earnings and likes MSFT, NFLX and UBER\n• miramurati - Thinking Machines launches Inkling Interaction, an AI that perceives continuously and acts when needed; live in the US"
+  "message": "Daily Brief Sat 19 Dec\n• Demis Hassabis - Artificial Analysis says Gemini Helium ties Claude Opus 5.5 at 55 points for ~32% of its cost per task ($3.80 vs $11.99)\n• Bill Ackman - Shares Neel Nanda's resignation as head of Google's interpretability team, saying AI safety isn't on track\n• Greg Brockman - OpenAI's GPT-Live-1.2 adds live video, phone screen sharing and 15 new voices to ChatGPT\n• Mira Murati - Thinking Machines' TinkerBench finds top agents improve a fine-tuned model 28%, running at ~1% of frontier cost\n• Elon Musk - SpaceX will connect BEAD-eligible households without subsidies and is turning down $600M+, Musk says"
 }
