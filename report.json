@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T04:24:17+02:00",
-  "overview": "Google's Gemini Helium launch led the day. Artificial Analysis says it ties Claude Opus 5.5 on its index at about a third of the cost per task. Elsewhere in AI, Google's interpretability lead Neel Nanda resigned over safety, OpenAI shipped GPT-Live-1.2, and Thinking Machines released an agent fine-tuning benchmark. On the business side, Musk's feed centred on SpaceX's refusal of BEAD broadband subsidies, Starlink hardware and used Tesla prices.",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:04:10+02:00",
+  "overview": "Tesla's FSD V15.2 rollout dominated the feed. Elon Musk reposted dozens of clips showing Grok voice control, tap-to-park and reverse garage parking, and he also said SpaceX will give 2 more shares to newly claimed child accounts. Other notable items: Michael Burry ranked Uber as a 'Castle' moat stock, AI tools are being used to flag fraud in scientific papers (including allegations against MIT's president), and Mustafa Suleyman shared numbers on how many people use AI for health questions.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,54 +10,61 @@
   },
   "top_items": [
     {
-      "title": "Demis Hassabis - Artificial Analysis says Gemini Helium ties Claude Opus 5.5 at 55 points for ~32% of its cost per task ($3.80 vs $11.99)",
-      "notes": "https://x.com/demishassabis/status/2133998167653818577",
-      "url": "https://x.com/demishassabis/status/2133998167653818577",
-      "who": "demishassabis",
-      "platform": "X"
-    },
-    {
-      "title": "Bill Ackman - Shares Neel Nanda's resignation as head of Google's interpretability team, saying AI safety isn't on track",
-      "notes": "https://x.com/BillAckman/status/2134100024854282680",
-      "url": "https://x.com/BillAckman/status/2134100024854282680",
-      "who": "BillAckman",
-      "platform": "X"
-    },
-    {
-      "title": "Greg Brockman - OpenAI's GPT-Live-1.2 adds live video, phone screen sharing and 15 new voices to ChatGPT",
-      "notes": "https://x.com/gdb/status/2133993424911282209",
-      "url": "https://x.com/gdb/status/2133993424911282209",
-      "who": "gdb",
-      "platform": "X"
-    },
-    {
-      "title": "Mira Murati - Thinking Machines' TinkerBench finds top agents improve a fine-tuned model 28%, running at ~1% of frontier cost",
-      "notes": "https://x.com/miramurati/status/2134056624490938423",
-      "url": "https://x.com/miramurati/status/2134056624490938423",
-      "who": "miramurati",
-      "platform": "X"
-    },
-    {
-      "title": "Elon Musk - SpaceX will connect BEAD-eligible households without subsidies and is turning down $600M+, Musk says",
-      "notes": "https://x.com/elonmusk/status/2134101691779686578",
-      "url": "https://x.com/elonmusk/status/2134101691779686578",
+      "title": "elonmusk - Tesla FSD V15.2 is rolling out with Grok voice control: say 'take me to the grocery store' and it backs out, drives and parks",
+      "notes": "https://x.com/elonmusk/status/2136754199035625669",
+      "url": "https://x.com/elonmusk/status/2136754199035625669",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Steve Eisman says on CNBC that AI labs are manufacturing a crisis to win moat-building regulation",
-      "notes": "https://x.com/burrytracker/status/2134023993430880705",
-      "url": "https://x.com/burrytracker/status/2134023993430880705",
+      "title": "elonmusk - SpaceX will transfer 2 shares to every US child whose account was claimed after last week's initial transfer",
+      "notes": "https://x.com/elonmusk/status/2137009519335182585",
+      "url": "https://x.com/elonmusk/status/2137009519335182585",
+      "who": "elonmusk",
+      "platform": "X"
+    },
+    {
+      "title": "burrytracker - Burry ranks $UBER #21 of 70 with a 'Castle' moat and 12.8% implied annual return, ahead of $NFLX and $AVGO",
+      "notes": "https://x.com/burrytracker/status/2136903718003986671",
+      "url": "https://x.com/burrytracker/status/2136903718003986671",
       "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "Chamath Palihapitiya - 8090 is hiring sellers at $750k-$2M+ cash and got 300+ applications in 30 minutes",
-      "notes": "https://x.com/chamath/status/2134065083412324639",
-      "url": "https://x.com/chamath/status/2134065083412324639",
+      "title": "chamath - Two outsiders reportedly used AI to flag 740 published studies whose numbers matched random number generator output",
+      "notes": "https://x.com/chamath/status/2136846314289926478",
+      "url": "https://x.com/chamath/status/2136846314289926478",
       "who": "chamath",
+      "platform": "X"
+    },
+    {
+      "title": "BillAckman - Ackman urges MIT to investigate claims that a 2017 paper by its president dropped 4 data points, moving p from 0.054 to 0.019",
+      "notes": "https://x.com/BillAckman/status/2136943163298418938",
+      "url": "https://x.com/BillAckman/status/2136943163298418938",
+      "who": "BillAckman",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Repost claims SpaceX is using 91% of rated rack power to train Grok's 3.6 trillion parameter looped model",
+      "notes": "https://x.com/elonmusk/status/2136755607969599538",
+      "url": "https://x.com/elonmusk/status/2136755607969599538",
+      "who": "elonmusk",
+      "platform": "X"
+    },
+    {
+      "title": "mustafasuleyman - Over 300 million people ask AI about their health every week, and over 90% of those users pay nothing",
+      "notes": "https://x.com/mustafasuleyman/status/2136825168248889544",
+      "url": "https://x.com/mustafasuleyman/status/2136825168248889544",
+      "who": "mustafasuleyman",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - SpaceX's superintelligence team is hiring, and Musk says it still takes junior engineers with exceptional ability",
+      "notes": "https://x.com/elonmusk/status/2136883838664200474",
+      "url": "https://x.com/elonmusk/status/2136883838664200474",
+      "who": "elonmusk",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Sat 19 Dec\n• Demis Hassabis - Artificial Analysis says Gemini Helium ties Claude Opus 5.5 at 55 points for ~32% of its cost per task ($3.80 vs $11.99)\n• Bill Ackman - Shares Neel Nanda's resignation as head of Google's interpretability team, saying AI safety isn't on track\n• Greg Brockman - OpenAI's GPT-Live-1.2 adds live video, phone screen sharing and 15 new voices to ChatGPT\n• Mira Murati - Thinking Machines' TinkerBench finds top agents improve a fine-tuned model 28%, running at ~1% of frontier cost\n• Elon Musk - SpaceX will connect BEAD-eligible households without subsidies and is turning down $600M+, Musk says"
+  "message": "Daily Brief Sun 27 Dec\n• elonmusk - Tesla FSD V15.2 is rolling out with Grok voice control: say 'take me to the grocery store' and it backs out, drives and parks\n• elonmusk - SpaceX will transfer 2 shares to every US child whose account was claimed after last week's initial transfer\n• burrytracker - Burry ranks $UBER #21 of 70 with a 'Castle' moat and 12.8% implied annual return, ahead of $NFLX and $AVGO\n• chamath - Two outsiders reportedly used AI to flag 740 published studies whose numbers matched random number generator output\n• BillAckman - Ackman urges MIT to investigate claims that a 2017 paper by its president dropped 4 data points, moving p from 0.054 to 0.019"
 }
