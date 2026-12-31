@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T05:04:10+02:00",
-  "overview": "Tesla's FSD V15.2 rollout dominated the feed. Elon Musk reposted dozens of clips showing Grok voice control, tap-to-park and reverse garage parking, and he also said SpaceX will give 2 more shares to newly claimed child accounts. Other notable items: Michael Burry ranked Uber as a 'Castle' moat stock, AI tools are being used to flag fraud in scientific papers (including allegations against MIT's president), and Mustafa Suleyman shared numbers on how many people use AI for health questions.",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T05:24:18+02:00",
+  "overview": "The day was dominated by the Anthropic fight. A NYT report says SpaceX and Tesla were cut off from Claude, critics including Ackman, Chamath and Sacks allege Anthropic 'spyware', and Dario Amodei says security is now Anthropic's top priority. Musk also says a Grok 5 beta is open to select users, Burry's Palo Alto short is under water, and Tesla posted year-end production and satisfaction numbers.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "elonmusk - Tesla FSD V15.2 is rolling out with Grok voice control: say 'take me to the grocery store' and it backs out, drives and parks",
-      "notes": "https://x.com/elonmusk/status/2136754199035625669",
-      "url": "https://x.com/elonmusk/status/2136754199035625669",
+      "title": "DarioAmodei - Anthropic says it avoided this week's attacks and is moving top capabilities staff to security, even if models ship slower",
+      "notes": "https://x.com/DarioAmodei/status/2138418069097906601",
+      "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+      "who": "DarioAmodei",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Musk disputes NYT report that SpaceX/Tesla were cut off from Claude; Gavin Baker says Claude tokens were ~0.0001% of Grok training",
+      "notes": "https://x.com/elonmusk/status/2138377405211246993",
+      "url": "https://x.com/elonmusk/status/2138377405211246993",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "elonmusk - SpaceX will transfer 2 shares to every US child whose account was claimed after last week's initial transfer",
-      "notes": "https://x.com/elonmusk/status/2137009519335182585",
-      "url": "https://x.com/elonmusk/status/2137009519335182585",
-      "who": "elonmusk",
-      "platform": "X"
-    },
-    {
-      "title": "burrytracker - Burry ranks $UBER #21 of 70 with a 'Castle' moat and 12.8% implied annual return, ahead of $NFLX and $AVGO",
-      "notes": "https://x.com/burrytracker/status/2136903718003986671",
-      "url": "https://x.com/burrytracker/status/2136903718003986671",
-      "who": "burrytracker",
-      "platform": "X"
-    },
-    {
-      "title": "chamath - Two outsiders reportedly used AI to flag 740 published studies whose numbers matched random number generator output",
-      "notes": "https://x.com/chamath/status/2136846314289926478",
-      "url": "https://x.com/chamath/status/2136846314289926478",
+      "title": "chamath - Chamath says Anthropic must show its alleged 'spyware' didn't exfiltrate corporate or government data, or it's 'Cambridge Analytica 2.0'",
+      "notes": "https://x.com/chamath/status/2138351208549298271",
+      "url": "https://x.com/chamath/status/2138351208549298271",
       "who": "chamath",
       "platform": "X"
     },
     {
-      "title": "BillAckman - Ackman urges MIT to investigate claims that a 2017 paper by its president dropped 4 data points, moving p from 0.054 to 0.019",
-      "notes": "https://x.com/BillAckman/status/2136943163298418938",
-      "url": "https://x.com/BillAckman/status/2136943163298418938",
-      "who": "BillAckman",
-      "platform": "X"
-    },
-    {
-      "title": "elonmusk - Repost claims SpaceX is using 91% of rated rack power to train Grok's 3.6 trillion parameter looped model",
-      "notes": "https://x.com/elonmusk/status/2136755607969599538",
-      "url": "https://x.com/elonmusk/status/2136755607969599538",
+      "title": "elonmusk - Musk says the new Grok beats all public frontier models on some Tesla/SpaceX engineering benchmarks and is opening a Grok 5 beta",
+      "notes": "https://x.com/elonmusk/status/2138440381725319215",
+      "url": "https://x.com/elonmusk/status/2138440381725319215",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "mustafasuleyman - Over 300 million people ask AI about their health every week, and over 90% of those users pay nothing",
-      "notes": "https://x.com/mustafasuleyman/status/2136825168248889544",
-      "url": "https://x.com/mustafasuleyman/status/2136825168248889544",
-      "who": "mustafasuleyman",
+      "title": "burrytracker - Palo Alto Networks is up 13% since Burry disclosed his short; he says it went from under 10x to ~30x sales",
+      "notes": "https://x.com/burrytracker/status/2138305821205295190",
+      "url": "https://x.com/burrytracker/status/2138305821205295190",
+      "who": "burrytracker",
       "platform": "X"
     },
     {
-      "title": "elonmusk - SpaceX's superintelligence team is hiring, and Musk says it still takes junior engineers with exceptional ability",
-      "notes": "https://x.com/elonmusk/status/2136883838664200474",
-      "url": "https://x.com/elonmusk/status/2136883838664200474",
+      "title": "elonmusk - Musk urges parents to claim their child's account; post he quoted says 70M accounts are open and only 15M claimed",
+      "notes": "https://x.com/elonmusk/status/2138338241606565984",
+      "url": "https://x.com/elonmusk/status/2138338241606565984",
+      "who": "elonmusk",
+      "platform": "X"
+    },
+    {
+      "title": "dwarkesh_sp - Dwarkesh says Opus 5.6-era models are startlingly good at coding and continual learning is the next big unlock",
+      "notes": "https://x.com/dwarkesh_sp/status/2138374174221725769",
+      "url": "https://x.com/dwarkesh_sp/status/2138374174221725769",
+      "who": "dwarkesh_sp",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Musk touts Giga Shanghai's 1 millionth vehicle of 2026 and Tesla's top Consumer Reports owner-satisfaction score of 86%",
+      "notes": "https://x.com/elonmusk/status/2138328384832942308",
+      "url": "https://x.com/elonmusk/status/2138328384832942308",
       "who": "elonmusk",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Sun 27 Dec\n• elonmusk - Tesla FSD V15.2 is rolling out with Grok voice control: say 'take me to the grocery store' and it backs out, drives and parks\n• elonmusk - SpaceX will transfer 2 shares to every US child whose account was claimed after last week's initial transfer\n• burrytracker - Burry ranks $UBER #21 of 70 with a 'Castle' moat and 12.8% implied annual return, ahead of $NFLX and $AVGO\n• chamath - Two outsiders reportedly used AI to flag 740 published studies whose numbers matched random number generator output\n• BillAckman - Ackman urges MIT to investigate claims that a 2017 paper by its president dropped 4 data points, moving p from 0.054 to 0.019"
+  "message": "Daily Brief Thu 31 Dec\n• DarioAmodei - Anthropic says it avoided this week's attacks and is moving top capabilities staff to security, even if models ship slower\n• elonmusk - Musk disputes NYT report that SpaceX/Tesla were cut off from Claude; Gavin Baker says Claude tokens were ~0.0001% of Grok training\n• chamath - Chamath says Anthropic must show its alleged 'spyware' didn't exfiltrate corporate or government data, or it's 'Cambridge Analytica 2.0'\n• elonmusk - Musk says the new Grok beats all public frontier models on some Tesla/SpaceX engineering benchmarks and is opening a Grok 5 beta\n• burrytracker - Palo Alto Networks is up 13% since Burry disclosed his short; he says it went from under 10x to ~30x sales"
 }
