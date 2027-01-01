@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T05:24:18+02:00",
-  "overview": "The day was dominated by the Anthropic fight. A NYT report says SpaceX and Tesla were cut off from Claude, critics including Ackman, Chamath and Sacks allege Anthropic 'spyware', and Dario Amodei says security is now Anthropic's top priority. Musk also says a Grok 5 beta is open to select users, Burry's Palo Alto short is under water, and Tesla posted year-end production and satisfaction numbers.",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:37:36+02:00",
+  "overview": "The day was dominated by SpaceX's launch of Grok 5 in beta. Elon Musk reposted dozens of benchmark claims and demo projects, and pushed back on claims that the model was distilled from Anthropic's Claude. Tesla's year-end updates (Optimus Gen 3, 20M robotaxi miles) and SpaceX's 2026 launch tally were the other notable items.",
   "report_url": "",
   "status": {
     "x": "ok",
@@ -10,61 +10,61 @@
   },
   "top_items": [
     {
-      "title": "DarioAmodei - Anthropic says it avoided this week's attacks and is moving top capabilities staff to security, even if models ship slower",
-      "notes": "https://x.com/DarioAmodei/status/2138418069097906601",
-      "url": "https://x.com/DarioAmodei/status/2138418069097906601",
-      "who": "DarioAmodei",
-      "platform": "X"
-    },
-    {
-      "title": "elonmusk - Musk disputes NYT report that SpaceX/Tesla were cut off from Claude; Gavin Baker says Claude tokens were ~0.0001% of Grok training",
-      "notes": "https://x.com/elonmusk/status/2138377405211246993",
-      "url": "https://x.com/elonmusk/status/2138377405211246993",
+      "title": "elonmusk - SpaceX launches Grok 5 in beta; Musk claims a 'clear path to #1' after it scored 60 on Artificial Analysis",
+      "notes": "https://x.com/elonmusk/status/2138741044728733747",
+      "url": "https://x.com/elonmusk/status/2138741044728733747",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "chamath - Chamath says Anthropic must show its alleged 'spyware' didn't exfiltrate corporate or government data, or it's 'Cambridge Analytica 2.0'",
-      "notes": "https://x.com/chamath/status/2138351208549298271",
-      "url": "https://x.com/chamath/status/2138351208549298271",
-      "who": "chamath",
-      "platform": "X"
-    },
-    {
-      "title": "elonmusk - Musk says the new Grok beats all public frontier models on some Tesla/SpaceX engineering benchmarks and is opening a Grok 5 beta",
-      "notes": "https://x.com/elonmusk/status/2138440381725319215",
-      "url": "https://x.com/elonmusk/status/2138440381725319215",
+      "title": "elonmusk - Grok 5 runs on a 1.8T looped model; a 3.6T version is 35% through an 18-day pre-training run, Musk says",
+      "notes": "https://x.com/elonmusk/status/2138747821062861268",
+      "url": "https://x.com/elonmusk/status/2138747821062861268",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "burrytracker - Palo Alto Networks is up 13% since Burry disclosed his short; he says it went from under 10x to ~30x sales",
-      "notes": "https://x.com/burrytracker/status/2138305821205295190",
-      "url": "https://x.com/burrytracker/status/2138305821205295190",
-      "who": "burrytracker",
-      "platform": "X"
-    },
-    {
-      "title": "elonmusk - Musk urges parents to claim their child's account; post he quoted says 70M accounts are open and only 15M claimed",
-      "notes": "https://x.com/elonmusk/status/2138338241606565984",
-      "url": "https://x.com/elonmusk/status/2138338241606565984",
+      "title": "elonmusk - SemiAnalysis ranks Grok 5 top in recursive self-improvement (39.0%) and edges GPT-Ada in software engineering, 31.1% vs 28.9%",
+      "notes": "https://x.com/elonmusk/status/2138765033786196038",
+      "url": "https://x.com/elonmusk/status/2138765033786196038",
       "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "dwarkesh_sp - Dwarkesh says Opus 5.6-era models are startlingly good at coding and continual learning is the next big unlock",
-      "notes": "https://x.com/dwarkesh_sp/status/2138374174221725769",
-      "url": "https://x.com/dwarkesh_sp/status/2138374174221725769",
-      "who": "dwarkesh_sp",
+      "title": "elonmusk - Musk backs Dylan Patel's view that Grok 5 is not distilled from Anthropic, citing different failure patterns on GDPx",
+      "notes": "https://x.com/elonmusk/status/2138801526424707371",
+      "url": "https://x.com/elonmusk/status/2138801526424707371",
+      "who": "elonmusk",
       "platform": "X"
     },
     {
-      "title": "elonmusk - Musk touts Giga Shanghai's 1 millionth vehicle of 2026 and Tesla's top Consumer Reports owner-satisfaction score of 86%",
-      "notes": "https://x.com/elonmusk/status/2138328384832942308",
-      "url": "https://x.com/elonmusk/status/2138328384832942308",
+      "title": "DavidSacks - Tesla shows Optimus Gen 3, which it says runs fully autonomously on onboard cameras and compute with no teleoperation",
+      "notes": "https://x.com/DavidSacks/status/2138724894485450922",
+      "url": "https://x.com/DavidSacks/status/2138724894485450922",
+      "who": "DavidSacks",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Tesla's robotaxi fleet has passed 20 million autonomous miles, according to a Robotaxi post reshared by Musk",
+      "notes": "https://x.com/elonmusk/status/2138760500163022881",
+      "url": "https://x.com/elonmusk/status/2138760500163022881",
+      "who": "elonmusk",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - Musk says Grok 5 is not restricted for AI research work and claims it ranks #1 in the world at helping with it",
+      "notes": "https://x.com/elonmusk/status/2138751939575746665",
+      "url": "https://x.com/elonmusk/status/2138751939575746665",
+      "who": "elonmusk",
+      "platform": "X"
+    },
+    {
+      "title": "elonmusk - SpaceX closed 2026 with 136 Falcon missions and five Starship flights",
+      "notes": "https://x.com/elonmusk/status/2138762106480599523",
+      "url": "https://x.com/elonmusk/status/2138762106480599523",
       "who": "elonmusk",
       "platform": "X"
     }
   ],
-  "message": "Daily Brief Thu 31 Dec\n• DarioAmodei - Anthropic says it avoided this week's attacks and is moving top capabilities staff to security, even if models ship slower\n• elonmusk - Musk disputes NYT report that SpaceX/Tesla were cut off from Claude; Gavin Baker says Claude tokens were ~0.0001% of Grok training\n• chamath - Chamath says Anthropic must show its alleged 'spyware' didn't exfiltrate corporate or government data, or it's 'Cambridge Analytica 2.0'\n• elonmusk - Musk says the new Grok beats all public frontier models on some Tesla/SpaceX engineering benchmarks and is opening a Grok 5 beta\n• burrytracker - Palo Alto Networks is up 13% since Burry disclosed his short; he says it went from under 10x to ~30x sales"
+  "message": "Daily Brief Fri 01 Jan\n• elonmusk - SpaceX launches Grok 5 in beta; Musk claims a 'clear path to #1' after it scored 60 on Artificial Analysis\n• elonmusk - Grok 5 runs on a 1.8T looped model; a 3.6T version is 35% through an 18-day pre-training run, Musk says\n• elonmusk - SemiAnalysis ranks Grok 5 top in recursive self-improvement (39.0%) and edges GPT-Ada in software engineering, 31.1% vs 28.9%\n• elonmusk - Musk backs Dylan Patel's view that Grok 5 is not distilled from Anthropic, citing different failure patterns on GDPx\n• DavidSacks - Tesla shows Optimus Gen 3, which it says runs fully autonomously on onboard cameras and compute with no teleoperation"
 }
